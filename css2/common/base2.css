@@ -1,0 +1,963 @@
+@charset "utf-8";
+
+/* Table Of Contents
+---------------------------------------------------------------------------- 
+General Elements
+header
+gNav
+visual
+topicPath
+footer
+---------------------------------------------------------------------------- */
+
+/*General Elements
+---------------------------------------------------------------------------- */
+
+@media only screen and (max-width: 768px) {
+
+}
+.mac body {
+    font-size: 11px;
+}
+
+
+/*    検索窓    */
+.gsc-control-cse {
+    padding: 0 !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+.gsc-search-box-tools .gsc-search-box .gsc-input,
+.table.gsc-search-box td.gsc-input,
+.table.gsc-search-box td.gsc-input,
+.gsc-search-box-tools .gsc-search-box .gsc-input {
+    padding-right: 0 !important;
+}
+td.gsc-search-button {
+    width: 20px !important;
+}
+input.gsc-search-button-v2 {
+    padding: 6px 10px !important;
+    margin-top: 4px !important;
+}
+form.gsc-search-box,
+table.gsc-search-box {
+    margin-bottom: 0 !important;
+}
+.gsc-results-wrapper-nooverlay,
+.gsc-results-wrapper-visible {
+    width: 800px;
+    background-color: #fff;
+    box-sizing: border-box;
+    padding: 0 10px;
+    position: relative !important;
+    left: -420px;
+}
+.gsc-tabsArea {
+    padding-top: 10px;
+}
+.gsc-imageResult {
+    float: none !important;
+}
+.gsc-results .gsc-cursor-box {
+    padding-bottom: 10px;
+}
+
+.contact .l-header-right-leftcon {
+    float: left;
+    width: 146px;
+}
+.top-contact {
+    position: absolute;
+    bottom: 0; /* 変更 top: 0;  */
+    right: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .contact .l-header-wrap {
+        left: 0 !important;
+        width: 100% !important;
+        background-color: #fff;
+        position: fixed;
+        top: 0;
+        z-index: 100000000;
+        box-shadow: 0 0 2px #aaa;
+    }
+    .contact .l-header {
+        width: 100% !important;
+        min-width: 1px;
+        height: 45px;
+        padding: 0;
+        position: relative;
+    }
+
+    .contact .l-header h1 {
+        display: none;
+    }
+
+    .solution-none {
+        width: 100% !important;
+    }
+}
+
+/* l-gNav
+---------------------------------------------------------------------------- */
+.l-gNav {
+    max-width: 785px;
+    width: 53%;
+    float: right;
+    margin-top: 7px;
+    margin-left: 15px;
+}
+.l-gNav li {
+    max-width: 140px;
+    min-width: 100px;
+    width: 16.3%;
+    height: 50px;
+    float: left;
+    border-right: 1px solid #e5e5e5;
+    background-position: top center;
+    background-repeat: no-repeat;
+}
+.l-gNav .l-gNav-01 {
+    background-image: url(/design-preview-1105/images/common/icn_home.png);
+    width: 110px;
+}
+.l-gNav-02 {
+    background-image: url(/design-preview-1105/images/common/icn_solution.png);
+}
+.l-gNav-02 a {
+    font-size: 0.9em !important;
+    vertical-align: bottom;
+    letter-spacing: -0.1em;
+}
+.l-gNav-03 {
+    background-image: url(/design-preview-1105/images/common/icn_seminar.png);
+}
+.l-gNav-04 {
+    background-image: url(/design-preview-1105/images/common/icn_adoption.png);
+    border-right: none !important;
+}
+.l-gNav-05 {
+    background-image: url(/design-preview-1105/images/common/icn_IR.png);
+}
+.l-gNav-06 {
+    background-image: url(/design-preview-1105/images/common/icn_company.png);
+}
+.l-gNav a {
+    color: #2691da;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    width: 80%;
+    padding-top: 30px; /* 変更 25px; */
+    height: 30px; /* 変更 22px; */
+    margin: 0 auto;
+    text-decoration: none;
+    border-bottom: 3px solid #e5e5e5;
+    position: relative;
+}
+/*下記追記*/
+
+.l-gNav > ul > li:nth-child(2) > a {
+    padding-top: 25px;
+    height: 35px;
+    line-height: 1.3;
+}
+
+.l-gNav a:after {
+    display: block;
+    content: "";
+    width: 0%;
+    height: 3px;
+    background-color: #e5e5e5;
+    margin: auto;
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    right: 0;
+    transition: 0.25s ease-out;
+    -webkit-transition: 0.25s ease-out;
+    -moz-transition: 0.25s ease-out;
+    -o-transition: 0.25s ease-out;
+    -ms-transition: 0.25s ease-out;
+}
+.l-gNav li:hover a:after {
+    width: 100%;
+    background-color: #2691da;
+}
+
+.meganav-triangle:before {
+    display: block;
+    content: "";
+    width: 17px;
+    height: 9px;
+    background-image: url(/design-preview-1105/images/common/meganav-triangle.png);
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 70px; /* 変更 66px */
+    margin: auto;
+    transition: 0.2s;
+    opacity: 0;
+}
+.l-gNav li:hover .meganav-triangle:before {
+    opacity: 1;
+}
+
+.is-overlay,
+.is-overlay2 {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/*カレント時*/
+.is-navactive a:after {
+    display: none;
+}
+.is-navactive a {
+    color: #93278f;
+    border-bottom: 3px solid #93278f;
+}
+.l-gNav-01.is-navactive {
+    background-image: url(/design-preview-1105/images/common/icn_home_active.png);
+}
+.l-gNav-02.is-navactive {
+    background-image: url(/design-preview-1105/images/common/icn_solution_active.png);
+}
+.l-gNav-03.is-navactive {
+    background-image: url(/design-preview-1105/images/common/icn_seminar_active.png);
+}
+.l-gNav-05.is-navactive {
+    background-image: url(/design-preview-1105/images/common/icn_IR_active.png);
+}
+.l-gNav-06.is-navactive {
+    background-image: url(/design-preview-1105/images/common/icn_company_active.png);
+}
+
+@media screen and (max-width: 768px) {
+    .l-gNav-sp {
+        height: 60px;
+    }
+
+    /* 開閉ボタン */
+    .l-gNav-sp-btn {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 60px;
+        height: 60px;
+        border: none;
+        background-color: #fff;
+        text-align: center;
+    }
+    .contact .l-gNav-sp-btn img {
+        width: 39px;
+        height: auto;
+        line-height: 70px;
+    }
+
+    /* ハンバーガーメニュー */
+    .l-gNav-sp-inner {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        right: -100%;
+        z-index: 99999999;
+        -webkit-transition: all 0.3s ease;
+        -moz-transition: all 0.3s ease;
+        -o-transition: all 0.3s ease;
+        transition: all 0.3s ease;
+    }
+    .l-gNav-sp-inner.is-open {
+        right: 0;
+    }
+    .l-gNav-sp-inner .scroll {
+        height: 100vh;
+        overflow-y: auto;
+    }
+    .l-gNav-sp-main ul {
+        position: relative;
+        width: 330px;
+        margin: 0 0 0 auto;
+        background-color: #006cc9;
+    }
+    .l-gNav-sp-main ul li {
+        display: block;
+        width: 100%;
+        position: relative;
+        background-repeat: no-repeat;
+        background-position: left 25px top 13px;
+        border-bottom: 1px solid #fff;
+    }
+    .l-gNav-sp-main ul li:first-child {
+        text-align: right;
+        height: 50px;
+    }
+    .l-gNav-sp-main ul li:first-child,
+    .l-gNav-sp-main ul li:last-child {
+        border-bottom: none;
+    }
+    .l-gNav-sp-main ul li a,
+    .l-gNav-sp-main ul li p {
+        text-decoration: none;
+        color: #fff;
+        font-size: 14px;
+        height: 60px;
+        padding-left: 78px;
+        display: block;
+        box-sizing: border-box;
+        vertical-align: middle;
+        padding-top: 18px;
+    }
+    .l-gNav-sp-main ul li button {
+        width: 60px;
+        height: 60px;
+        border: none;
+        background-color: transparent;
+        display: inline-block;
+    }
+    .contact .l-gNav-sp-main ul li button img {
+        width: 28px;
+        height: auto;
+    }
+
+    .l-gNav-sp-01 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_home.png");
+        background-size: 35.5px auto;
+    }
+    .l-gNav-sp-02 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_solution.png");
+        background-size: 30px auto;
+    }
+    .l-gNav-sp-03 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_seminar.png");
+        background-size: 35px auto;
+    }
+    .l-gNav-sp-04 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_company.png");
+        background-size: 28.5px auto;
+    }
+    .l-gNav-sp-04 .f-open-btn {
+    }
+    .l-gNav-sp-04 .f-open-tgt a,
+    .l-gNav-sp-05 .f-open-tgt a {
+        text-decoration: underline !important;
+        height: 30px !important;
+        padding-top: 0 !important;
+        height: 50px;
+    }
+    .l-gNav-sp-05 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_ir.png");
+        background-size: 29.5px auto;
+    }
+    .l-gNav-sp-06 {
+        background-image: url("/design-preview-1105/images/common/icn_sp_recruit.png");
+        background-size: 29px auto;
+    }
+    .l-gNav-sp-06 a {
+        text-decoration: underline !important;
+        height: 30px !important;
+        padding-top: 0 !important;
+        height: 50px;
+    }
+    .l-gNav-sp-06 .f-open-btn {
+        background-image: url("/design-preview-1105/images/common/icn_arr_sp_open.png");
+        background-size: 8.5px auto;
+        background-repeat: no-repeat;
+        background-position: top 25px center;
+        margin-bottom: -10px;
+    }
+    .l-gNav-sp-06 .f-open-btn.is-open {
+        background-image: url("/design-preview-1105/images/common/icn_arr_sp_close.png");
+    }
+
+    /* サブメニュー */
+    .l-gNav-sp-sub {
+        display: block;
+        width: 330px;
+        position: relative;
+        background-color: #006cc9;
+        margin: 0 0 0 auto;
+        padding: 10px 40px 5px;
+        box-sizing: border-box;
+    }
+    .l-gNav-sp-sub li {
+        display: inline-block;
+        float: left;
+        width: 50%;
+        margin-bottom: 15px;
+    }
+    .l-gNav-sp-sub li a {
+        color: #fff;
+        text-decoration: none;
+        padding-left: 20px;
+        display: block;
+        background-image: url("/design-preview-1105/images/common/icn_right_triangle_sp.png");
+        background-repeat: no-repeat;
+        background-position: left center;
+        background-size: 9.5px auto;
+    }
+
+    /* サイト内検索 */
+    .l-gNav-sp-inner .search {
+        position: relative;
+        box-sizing: border-box;
+        background-color: #fff;
+        bottom: auto;
+        width: 330px;
+        padding: 30px 40px;
+        height: auto;
+        margin: 0 0 80px auto;
+        clear: both;
+    }
+    .l-gNav-sp-inner .search-inner {
+        position: relative;
+        display: block !important;
+    }
+    .l-gNav-sp-inner .search input[type="text"] {
+        display: block;
+        width: 247.5px;
+        height: 41px;
+        line-height: 41px;
+        font-family: inherit;
+        margin: 0 !important;
+        padding-right: 50px;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #cdcdcd;
+        box-sizing: border-box;
+    }
+    .l-gNav-sp-inner .search .submit_btn {
+        border: 0px;
+        width: 40px;
+        height: 40px;
+        background: url("/design-preview-1105/images/common/seabut_sp.png") center center no-repeat;
+        background-size: 100% auto;
+        position: absolute;
+        top: 0;
+        right: 1px;
+    }
+    /* お問い合わせ */
+    .l-gNav-sp-contact {
+        margin-top: 16px;
+    }
+    .contact .l-gNav-sp-contact img {
+        height: 40px;
+        width: auto;
+    }
+    /* 背景 */
+    .l-gNav-sp-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.6);
+        display: none;
+    }
+}
+
+/* メガナビ
+---------------------------------------------------------------------------- */
+.meganav-wrap {
+    width: 1200px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 60px;
+    margin: auto;
+}
+.meganav {
+    margin-top: 34px; /* 変更 30px */
+    width: 1200px;
+    background-color: #fff;
+    box-sizing: border-box;
+    padding: 35px 30px;
+    display: none;
+}
+.mgnv-02 {
+    width: 735px;
+    margin: 34px auto 0; /* 変更 30px*/
+}
+.meganav-in {
+    width: 207px;
+    float: left;
+    margin-right: 25px;
+}
+.mgnv-in-02 {
+    width: 210px;
+    margin-left: 25px;
+}
+.mgnv-in-03 {
+    width: 350px;
+}
+.meganav-in:last-of-type {
+    margin-right: 0;
+}
+.meganav-in li {
+    max-width: 100%;
+    width: 175px;
+    height: auto;
+    border: none;
+    margin-bottom: 10px;
+}
+.meganav-in a {
+    width: 187px;
+    height: auto;
+    padding: 2px 0 0 20px;
+    text-align: left;
+    border-bottom: none;
+    color: #494949;
+    background-image: url(/design-preview-1105/images/common/icn_triangle_01.jpg);
+    background-repeat: no-repeat;
+    background-position: left center;
+    font-weight: normal;
+    vertical-align: bottom;
+    line-height: 1.3em;
+}
+.meganav-in a:after {
+    display: none;
+}
+.meganav-in a:hover {
+    text-decoration: underline;
+}
+.meganav-mh {
+    width: 100% !important;
+    background-color: #2691da;
+    color: #fff;
+    box-sizing: border-box;
+    background-position: 7px center !important;
+    font-weight: normal;
+    height: 33px;
+    line-height: 33px;
+    padding-left: 2em;
+}
+.mgnv-in-03-left {
+    float: left;
+    width: 195px;
+}
+.mgnv-in-03-right {
+    float: right;
+    width: 150px;
+}
+.mg-icn01 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_01.jpg);
+}
+.mg-icn02 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_02.jpg);
+}
+.mg-icn03 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_03.jpg);
+}
+.mg-icn04 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_04.jpg);
+}
+.mg-icn05 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_05.jpg);
+}
+.mg-icn06 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_06.jpg);
+}
+.mg-icn07 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_07.jpg);
+}
+.mg-icn08 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_08.jpg);
+}
+.mg-icn09 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_09.jpg);
+}
+.mg-icn10 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_10.jpg);
+}
+.mg-icn11 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_11.jpg);
+}
+.mg-icn12 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_12.jpg);
+}
+.mg-icn13 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_13.jpg);
+}
+.mg-icn14 {
+    background-image: url(/design-preview-1105/images/common/icn_meganav_14.jpg);
+}
+
+/* l-topicPath　パン屑
+---------------------------------------------------------------------------- */
+
+.crumb {
+    width: 1200px;
+    margin: 20px auto 50px;
+}
+.crumb li {
+    float: left;
+}
+.crumblist:after {
+    display: inline-block;
+    content: "＞";
+    padding: 0 1em;
+}
+ ol{
+    list-style: none!important;
+    padding: 0;
+    font-size: 12px;
+}
+@media screen and (max-width: 768px) {
+    .crumb {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10px auto 20px;
+        padding: 0 15px;
+        font-size: 12px !important;
+    }
+    .crumblist:after {
+        padding: 0;
+        font-size: 10px !important;
+    }
+    .l-pageBody ol
+    {
+        padding: 0 15px;  
+    }
+
+}
+
+/* l-content
+---------------------------------------------------------------------------- */
+.l-pageBody {
+    width: 100%;
+}
+.l-pageBody-2 {
+    width: 1200px;
+    margin: 0 auto;
+}
+.l-pageBody-3 {
+    width: 1000px;
+    margin: 0 auto;
+}
+.l-content {
+    width: 900px;
+    float: right;
+    box-sizing: border-box;
+    padding-left: 20px;
+}
+@media screen and (max-width: 768px) {
+    .l-pageBody-2 {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    .l-pageBody-3 {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    .l-content {
+        width: 100%;
+        float: none;
+        box-sizing: border-box;
+        padding-left: 0;
+    }
+}
+
+/* l-sidebar
+---------------------------------------------------------------------------- */
+.l-sidebar {
+    width: 270px;
+    float: left;
+    box-sizing: border-box;
+    padding: 9px;
+    border: solid 1px #cdcdcd;
+    padding-bottom: 25px;
+    margin-bottom: 80px;
+}
+.sidebar-con {
+    width: 100%;
+    border-bottom: dotted 1px #b2b2b2;
+    padding-bottom: 10px;
+}
+.sidebar-con:last-of-type {
+    border-bottom: none;
+}
+.sidebar-con li a {
+    font-size: 15px;
+    color: #2f2f2f;
+    text-decoration: none;
+    display: block;
+    padding-left: 1.8em;
+    background-image: url(/design-preview-1105/images/common/icn_lt.png);
+    background-repeat: no-repeat;
+    background-position: 5px center;
+    padding: 10px 0 10px 1.5em;
+    line-height: 1;
+    transition: 0.2s;
+}
+.sidebar-con .sideba-jump a {
+    background-image: url(/design-preview-1105/images/common/icn_jump.png);
+}
+.sidebar-con li a:hover {
+    background-color: #e3f3fd;
+}
+.l-sidebar .sidebar-mh {
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 1.3em;
+    margin: 10px 0 5px;
+    pointer-events: none;
+}
+.l-sidebar .sidebar-mh-1 {
+    background-image: url(/design-preview-1105/images/common/sidebar/icn_01.png);
+}
+.l-sidebar .sidebar-mh-2 {
+    background-image: url(https://www.quest.co.jp/images/common/sidebar/icn_07.png);
+}
+.l-sidebar .sidebar-mh-3 {
+    background-image: url(/design-preview-1105/images/common/sidebar/icn_03.png);
+}
+.l-sidebar .sidebar-mh-4 {
+    background-image: url(/design-preview-1105/images/common/sidebar/icn_04.png);
+}
+.l-sidebar .sidebar-mh-5 {
+    background-image: url(/design-preview-1105/images/common/sidebar/icn_05.png);
+}
+.l-sidebar .sidebar-mh-6 {
+    background-image: url(/design-preview-1105/images/common/sidebar/icn_06.png);
+}
+.l-sidebar .sidebar-mh-7 {
+    background-image: url(/design-preview-1105/images/quest_001/icn_report_01.png);
+}
+
+.IR-nav-small {
+    font-size: 12px;
+    padding-left: 0.8em;
+}
+
+/*カレント時*/
+.sidebar-con li a.active {
+    background-color: #e3f3fd;
+}
+
+@media screen and (max-width: 768px) {
+    .l-sidebar {
+        width: 100%;
+        float: none;
+        display: block;
+        padding: 15px;
+        margin-bottom: 35px;
+    }
+    .sidebar-con-ttl a {
+        display: block;
+        text-decoration: none;
+        color: #fff;
+    }
+    .sidebar-con-ttl a span {
+        background-color: #2691da;
+        font-size: 18px;
+        display: block;
+        width: 100%;
+        height: 45px;
+        line-height: 45px;
+        padding-left: 15px;
+        box-sizing: border-box;
+        background-image: url("/design-preview-1105/images/common/icn_lt_w_sp.png");
+        background-position: right 15px center;
+        background-repeat: no-repeat;
+        background-size: 10px auto;
+    }
+    .sidebar-con {
+        border-left: solid 1px #b2b2b2;
+        border-right: solid 1px #b2b2b2;
+        border-bottom: solid 1px #b2b2b2;
+        padding-bottom: 0;
+        box-sizing: border-box;
+    }
+    .sidebar-con:last-of-type {
+        border-bottom: solid 1px #b2b2b2;
+    }
+    .sidebar-con li a {
+        border-bottom: dotted 1px #b2b2b2;
+        background-image: url(/design-preview-1105/images/common/icn_lt.png);
+        background-repeat: no-repeat;
+        background-position: 5px center;
+        padding: 15px 15px 15px 30px;
+        margin: 0 15px;
+    }
+    .sidebar-con li:last-of-type a {
+        border-bottom: none;
+    }
+
+    .l-sidebar .sidebar-mh {
+        padding: 10px 15px 10px 45px;
+        background-position: left 15px center;
+        border-left: solid 1px #b2b2b2;
+        border-right: solid 1px #b2b2b2;
+        border-bottom: solid 1px #b2b2b2;
+        margin: 0;
+        box-sizing: border-box;
+        pointer-events: auto;
+        position: relative;
+    }
+    .l-sidebar .sidebar-mh::after {
+        content: "";
+        width: 13.5px;
+        height: 13.5px;
+        background-image: url("/design-preview-1105/images/common/icn_plus.png");
+        background-size: 100% auto;
+        background-repeat: no-repeat;
+        background-position: center center;
+        display: inline-block;
+        position: absolute;
+        right: 15px;
+        top: 16px;
+    }
+    .l-sidebar .sidebar-mh.is-open {
+        border-bottom: 1px dotted #b2b2b2;
+    }
+    .l-sidebar .sidebar-mh.is-open::after {
+        top: 15px;
+        background-image: url("/design-preview-1105/images/common/icn_minus.png");
+    }
+}
+
+/* l-footer
+---------------------------------------------------------------------------- */
+.l-pagetop {
+    width: 100%;
+    min-width: 1200px;
+    background-color: #2691da;
+    line-height: 70px;
+}
+.l-pagetop a {
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+.contact .l-pagetop a img {
+    vertical-align: middle;
+}
+.l-footer {
+    width: 100%;
+}
+.l-footerinner {
+    width: 1160px;
+    margin: 70px auto 0;
+}
+.l-footerleft {
+    float: left;
+    width: 50%;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+.l-footerleft-text {
+    float: right;
+    margin-right: 80px;
+}
+.l-footerleft-text-text {
+    color: #494949;
+    line-height: 1.2;
+}
+.l-footerright {
+    float: right;
+    width: 50%;
+    box-sizing: border-box;
+    border-left: 1px solid #4fb1ee;
+}
+.footer-navi-01 {
+    width: 530px; /* 変更 width: 470px */
+    float: right;
+    margin: 15px 0 10px;
+}
+.footer-navi-01 li {
+    float: left;
+    margin-bottom: 15px;
+}
+.footer-navi-01 .fn01-type-01,
+.footer-navi-01 .fn01-type-03,
+.footer-navi-01 .fn01-type-04 {
+    width: 185px;
+}
+.footer-navi-01 .fn01-type-02,
+.footer-navi-01 .fn01-type-05 {
+    width: 155px;
+}
+.footer-navi-01 li a {
+    background-image: url(/design-preview-1105/images/common/icn_triangle_01.jpg);
+    background-repeat: no-repeat;
+    background-position: center left;
+    padding-left: 1.5em;
+    color: #494949;
+}
+.footer-navi-02 {
+    width: 46em;
+    margin: 60px auto 15px;
+    color: #2691da;
+}
+.footer-navi-02 a {
+    color: #2691da;
+}
+.l-copy {
+    width: 100%;
+    min-width: 1200px;
+    background-color: #cce0ee;
+    text-align: center;
+    line-height: 30px;
+}
+.l-copy small {
+    color: #859fb2;
+}
+
+@media screen and (max-width: 768px) {
+    .l-pagetop {
+        min-width: 100%;
+        background-color: #2691da;
+        line-height: 45px;
+    }
+    .contact .l-pagetop img {
+        width: 23px;
+        height: auto;
+    }
+    .l-footerinner {
+        width: 100%;
+        margin: 25px auto 0;
+    }
+    .l-footerleft {
+        float: none;
+        width: 100%;
+        padding: 0 15px;
+    }
+    .l-footerleft h2 {
+        float: none !important;
+        margin-bottom: 8px;
+    }
+    .contact .l-footerleft h2 img {
+        width: 125.5px;
+        height: auto;
+    }
+    .l-footerleft-text {
+        float: none;
+        margin-right: 0;
+    }
+
+    .footer-navi-02 {
+        width: 100%;
+        margin: 8px auto 15px;
+        color: #2691da;
+        padding: 0 15px;
+        font-size: 13px;
+        box-sizing: border-box;
+    }
+
+    .l-copy {
+        min-width: inherit;
+    }
+}
+

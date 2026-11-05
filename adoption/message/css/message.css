@@ -1,0 +1,370 @@
+@charset "utf-8";
+
+/* kv */
+#kv {
+    margin-bottom: 6%;
+    position: relative;
+}
+
+#kv .img {
+    width: 87%;
+    height: 32vw;
+    background-image: url(../images/kv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 0 0;
+    position: relative
+}
+
+#kv .img img {
+    width: 100%;
+}
+
+#kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 105%;
+    background-color: #FFFDC8;
+    position: absolute;
+    right: -8%;
+    top: 14%;
+    z-index: -9;
+}
+
+#kv .copy {
+    border-width: 10px solid;
+    border-color: rgba(255, 255, 0, 0.50);
+    padding: 70px 250px 70px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 50%;
+    right: 6%;
+    transform: translateY(-50%);
+}
+
+#kv .copy h1 {
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #5D7FDB;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+#kv .copy h1 img {
+    width: 100%;
+}
+
+#kv .copy .sub {
+    font-size: 24px;
+}
+
+#kv .copy .txt {
+    color: #FFF;
+    background-color: #5D7FDB;
+    padding: 50px 200px 50px 60px;
+}
+
+#kv .copy .txt h2 {
+    font-size: 43px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+#kv .copy .txt .position {
+    font-size: 18px;
+}
+
+#kv .copy .txt .name {
+    font-size: 24px;
+}
+
+@media screen and (max-width:1500px) {
+    #kv .copy .txt {
+        padding: 30px 160px 30px 40px;
+    }
+    
+    #kv .copy .txt h2 {
+        font-size: 28px;
+    }
+    
+    #kv .copy .txt .position {
+        font-size: 16px;
+    }
+    
+    #kv .copy .txt .name {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    
+    #kv .copy {
+        padding: 50px 150px 50px 40px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 20px;
+    }
+    #kv .copy h1 {
+        font-size: 34px;
+    }
+    
+    #kv .copy h1 span {
+        font-size: 16px;
+    }
+    
+    #kv .copy .txt {
+        padding: 30px 120px 30px 40px;
+    }
+    
+    #kv .copy .txt h2 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    
+    #kv .copy {
+        padding: 40px 120px 40px 30px;
+    }
+    #kv .copy h1 {
+        font-size: 28px;
+    }
+    
+    #kv .copy h1 span {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+    
+    #kv .copy .txt {
+        padding: 20px 50px 20px 30px;
+    }
+    
+    #kv .copy .txt h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    #kv .img {
+        height: 60vw;
+
+    }
+    
+    #kv .copy h1 {
+        font-size: 24px;
+        padding-right: 20px;
+    }
+    
+    #kv .copy .txt {
+        padding: 20px 30px;
+    }
+    
+    #kv .copy .txt h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    #kv .copy .txt .position {
+        font-size: 14px;
+    }
+    
+    #kv .copy .txt .name {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #kv {
+        margin-bottom: 100px;
+    }
+    
+    #kv .copy {
+        top: 46%;
+        transform: translateX(0);
+    }
+    
+    #kv .copy h1 {
+        text-align: right;
+        margin-bottom: 15px;
+    }
+    
+    #kv .copy h1 span {
+        display: block;
+        margin-top: 12px;
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width:414px) {
+    #kv {
+        margin-bottom: 150px;
+    }
+}
+
+/* contents */
+article {
+    width: 100%;
+    max-width: 1070px;
+    margin: auto;
+}
+
+article:last-of-type {
+    margin-bottom: 160px;
+}
+
+article#growth section:not(:last-of-type) {
+    margin-bottom: 80px;
+}
+
+article#growth h3 {
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+    color: #5D7FDB;
+    margin-bottom: 40px;
+}
+
+article#growth p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+article#philosophy section,
+article#honesty section {
+    margin-bottom: 60px;
+}
+
+article#philosophy h3,
+article#honesty h3 {
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+    color: #5D7FDB;
+    margin-bottom: 50px;
+}
+
+article#philosophy section h4,
+article#honesty section h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFF;
+    background-color: #5D7FDB;
+    margin-bottom: 30px;
+    padding: 15px 30px;
+}
+
+article#philosophy section p,
+article#honesty section p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+article .img {
+    margin-top: 160px;
+    margin-bottom: 80px;
+    position: relative;
+}
+
+article .img::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    bottom: 15%;
+    z-index: -1;
+}
+
+article:nth-of-type(odd) .img::before {
+    background-color: #FFFDC8;
+    right: 4.5%;
+}
+
+article:nth-of-type(even) .img::before {
+    background-color: #E9F2FF;
+    left: 4.5%;
+}
+
+article .img img {
+    width: 100%;
+}
+
+@media screen and (max-width:1500px) {
+    article#growth h3 {
+        font-size: 32px;
+    }
+    
+    article#philosophy h3,
+    article#honesty h3 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    article {
+        width: 94%;
+    }
+    
+    article .img {
+        width: 92%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media screen and (max-width:991px) {
+    article#growth h3 {
+        font-size: 28px;
+    }
+    
+    article#philosophy h3,
+    article#honesty h3 {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    article#growth section:not(:last-of-type) {
+        margin-bottom: 50px;
+    }
+    
+    article#growth h3 {
+        font-size: 24px;
+        text-align: left;
+    }
+    
+    article#growth h3 br {
+        display: none;
+    }
+    
+    article#philosophy h3,
+    article#honesty h3 {
+        font-size: 24px;
+        text-align: left;
+    }
+    
+    article#philosophy h3 br,
+    article#honesty h3 br {
+        display: none;
+    }
+    
+    article#philosophy section h4,
+    article#honesty section h4 {
+        padding: 15px 15px;
+    }
+    
+    article .img {
+        margin-top: 100px;
+        margin-bottom: 50px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    
+}

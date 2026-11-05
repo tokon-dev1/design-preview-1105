@@ -1,0 +1,350 @@
+@charset "utf-8";
+
+/* kv */
+#kv {
+    margin-bottom: 6%;
+    position: relative;
+}
+
+#kv .img {
+    width: 87%;
+    height: 32vw;
+    background-image: url(../images/kv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 0 0;
+    position: relative
+}
+
+#kv .img img {
+    width: 100%;
+}
+
+#kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 105%;
+    background-color: #FFFDC8;
+    position: absolute;
+    right: -8%;
+    top: 14%;
+    z-index: -9;
+}
+
+#kv .copy {
+    padding: 70px 250px 70px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 50%;
+    right: 6%;
+    transform: translateY(-50%);
+}
+
+#kv .copy h1 {
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #5D7FDB;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+#kv .copy h1 img {
+    width: 100%;
+}
+
+#kv .copy .sub {
+    font-size: 24px;
+}
+
+@media screen and (max-width:1920px) {
+    
+    #kv .copy .sub {
+        font-size: 22px;
+    }   
+}
+
+@media screen and (max-width:1260px) {
+    
+    #kv .copy {
+        padding: 50px 150px 50px 40px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    
+    #kv .copy {
+        padding: 40px 120px 40px 30px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 44px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:768px) {    
+    #kv .copy {
+        padding: 20px 60px 20px 30px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #kv .copy h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 14px;
+    }
+}
+
+/* training-system */
+#training-system {
+	width: 90%;
+    max-width: 1170px;
+    margin: auto;
+	padding-top: 80px;
+}
+
+#training-system h2 {
+	color: #333333;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+#training-system h2 span {
+	color: #5D7FDB;
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    display: block;
+}
+
+#training-system p {
+	font-size: 16px;
+    line-height: 1.8;
+    max-width: 1010px;
+	margin-bottom: 90px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#training-system .img img {
+	width: 100%;
+}
+
+@media screen and (max-width:767px) {
+	#training-system h2 {
+		font-size: 16px;
+		margin-bottom: 40px;
+	}
+	
+	#training-system h2 span {
+		font-size: 34px;
+	}
+	
+	#training-system p {
+		margin-bottom: 60px;
+	}
+}
+
+/* contents */
+#contents {
+   padding-top: 40px;
+}
+
+#contents section.box {
+    padding: 60px 0;
+    z-index: 0;
+    position: relative;
+}
+
+#contents section.box:nth-of-type(even) {
+    background: #E9F2FF;
+}
+
+#contents section.box:nth-of-type(even) dl dt .training-content .content-box {
+	border-left: 5px solid #FFFFFF;
+}
+
+#contents section.box dl {
+    max-width: 1070px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#contents section.box dl dt {
+    width: calc(100% - (60px + 445px));
+    padding-top: 40px;
+    padding-left: 60px;
+    position: relative;
+}
+
+#contents section.box dl dt::before {
+    content: "";
+    font-size: 180px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: -20px;
+    z-index: -1;
+}
+
+#contents section.box:nth-of-type(odd) dl dt::before {
+    color: #E9F2FF;
+}
+
+#contents section.box:nth-of-type(even) dl dt::before {
+    color: #FFFFFF;
+}
+
+#contents section.box:nth-of-type(1) dl dt::before {
+    content: "01";
+}
+
+#contents section.box:nth-of-type(2) dl dt::before {
+    content: "02";
+}
+
+#contents section.box:nth-of-type(3) dl dt::before {
+    content: "03";
+}
+
+#contents section.box:nth-of-type(4) dl dt::before {
+    content: "04";
+}
+
+#contents section.box:nth-of-type(5) dl dt::before {
+    content: "05";
+}
+
+#contents section.box:nth-of-type(6) dl dt::before {
+    content: "06";
+}
+
+#contents section.box:nth-of-type(7) dl dt::before {
+    content: "07";
+}
+
+#contents section.box:nth-of-type(8) dl dt::before {
+    content: "08";
+}
+
+#contents section.box dl dt h2 {
+    font-size: 32px;
+    color: #5D7FDB;
+    margin-bottom: 30px;
+}
+
+#contents section.box dl dt p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+#contents section.box dl dt .training-content {
+	margin-top: 20px;
+}
+
+#contents section.box dl dt .training-content .content-heading {
+	color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #D2E3FF;
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 0px 15px;
+}
+
+#contents section.box dl dt .training-content .content-box {
+	font-size: 16px;
+    padding-left: 12px;
+    border-left: 5px solid #CDD7FF;
+}
+
+#contents section.box dl dt .training-content .content-box:not(:last-of-type) {
+	margin-bottom: 10px;
+}
+
+#contents section.box dl dt .training-content .content-box .training-name {
+	color: #5D7FDB;
+}
+
+#contents section.box dl dt .training-content .content-box .training-detail {
+	color: #333333;
+    font-weight: 400;
+}
+
+#contents section.box dl dd {
+    max-width: 445px;
+    width: 100%
+}
+
+#contents section.box dl dd .img img {
+    width: 100%;
+}
+
+@media screen and (max-width:991px) {
+    #contents section.box dl {
+        width: 94%;
+    }
+    
+    #contents section.box dl dt::before {
+        font-size: 130px;
+    }
+    
+    #contents section.box dl dt {
+        width: calc(100% - (60px + 38%));
+        padding-top: 20px;
+        padding-left: 50px;
+    }
+    
+    #contents section.box dl dt h2 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+    
+    #contents section.box dl dd {
+        max-width: 38%;
+    }
+}
+
+@media screen and (max-width:767px) {
+    #contents section.box dl {
+        max-width: 520px;
+        display: block;
+    }
+    
+    #contents section.box dl dt {
+        width: 100%;
+        margin-bottom: 30px;
+        padding-top: 30px;
+        padding-left: 0;
+    }
+    
+    #contents section.box dl dt::before {
+        font-size: 110px;
+    }
+    
+    #contents section.box dl dd {
+        max-width: 100%;
+    }
+}

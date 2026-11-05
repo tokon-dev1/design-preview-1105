@@ -1,0 +1,1176 @@
+@charset "utf-8";
+
+/* base */
+body#pagetop {
+    color: #333;
+    font-family: 'Noto Sans JP', sans-serif !important;
+    font-weight: 400;
+}
+
+body#pagetop section h2 {
+    color: #5D7FDB;
+    font-size: 48px;
+    line-height: 1;
+    margin-bottom: 50px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+}
+
+body#pagetop section h2 span {
+    color: #333;
+    font-size: 20px;
+    display: block;
+    padding-top: 25px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 400;
+}
+
+@media screen and (max-width:580px) {
+    body#pagetop section h2 {
+        font-size: 38px;
+    }
+    
+    body#pagetop section h2 span {
+        font-size: 18px;
+        padding-top: 15px;
+    }
+}
+
+/*btn*/
+.linkBtn a {
+    position: relative;
+    display: inline-block;
+    padding: 0 0 0 105px;
+    line-height: 50px;
+    color: #5D7FDB;
+    text-decoration: none;
+    outline: none;
+    font-size: 26px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+}
+
+.linkBtn {
+    margin-top: 44px;
+}
+
+.linkBtn a {
+    line-height: 2.9;
+    z-index: 99
+}
+
+.linkBtn a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 77px;
+    height: 77px;
+    border: 1px solid #5D7FDB;
+    border-radius:45px;
+    transition: .3s ease-out;
+}
+
+.linkBtn a:hover::before {
+    width: 245px;
+}
+
+.linkBtn a span::before {
+    content: "";
+    position: absolute;
+    left: 31px;
+    top: 30px;
+    z-index: -1;
+    width: 15px;
+    height: 15px;
+    background: #5D7FDB;
+    border-radius: 45px;
+    transition: .3s ease-out;
+}
+
+.linkBtn a span::after {
+    content: "";
+    position: absolute;
+    left: 44px;
+    top: 38px;
+    z-index: -1;
+    width: 55px;
+    height: 1px;
+    background: #5D7FDB;
+}
+
+@media screen and (max-width:991px) {
+    .linkBtn a::before {
+        width: 245px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .linkBtn {
+        margin-top: 20px;
+    }
+}
+
+/* kv */
+body#pagetop #kv {
+    margin-bottom: 8%;
+    position: relative;
+}
+
+body#pagetop #kv .img {
+    width: 70%;
+    margin: 0 0 0 auto;
+    position: relative
+}
+
+body#pagetop #kv .img img {
+    max-width: 100%;
+    text-align: right;
+}
+
+body#pagetop #kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    max-width: 1560px;
+    height: 105%;
+    background-color: #E9F2FF;
+    position: absolute;
+    left: -30%;
+    top: 14%;
+    z-index: -9;
+}
+@media screen and (max-width:768px) {
+    body#pagetop #kv .img::after {
+         width: 105%;}
+}
+
+body#pagetop #kv .copy {
+    text-align: center;
+    padding: 40px 10px 40px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 38%;
+}
+
+body#pagetop #kv .copy h1 {
+    line-height: 1;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+body#pagetop #kv .copy h1 img {
+    width: 100%;
+}
+
+body#pagetop #kv .copy .sub {
+    font-size: 24px;
+}
+
+body#pagetop #kv .slick-dots {
+    bottom: 15px;
+    right: 15%;
+    width: auto;
+}
+
+body#pagetop #kv .slick-dots li button:before {
+    font-size: 46px;
+}
+
+.scrolldown {
+    position:absolute;
+    bottom: 0;
+    left: 15%;
+    animation: arrowmove 1s ease-in-out infinite;
+}
+
+@keyframes arrowmove{
+    0% {
+        bottom:1%;
+    }
+    
+    50% {
+        bottom:3%;
+    }
+    
+    100% {
+        bottom:1%;
+    }
+ }
+
+.scrolldown span{
+    position: absolute;
+    left: 50%;
+    top: -90px;
+    transform: translateX(-50%);
+    color: #000;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+        -ms-writing-mode: tb-rl;
+        -webkit-writing-mode: vertical-rl;
+    writing-mode: vertical-rl;
+}
+
+.scrolldown::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: -5px;
+    width: 1px;
+    height: 14px;
+    background: #000;
+    transform: skewX(-31deg);
+}
+
+.scrolldown::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 1px;
+    height: 50px;
+    background: #000;
+}
+
+@media screen and (max-width:1920px) {
+    body#pagetop #kv .copy h1 {
+        width: 350px;
+    }
+    
+    body#pagetop #kv .copy .sub {
+    font-size: 22px;
+}
+}
+
+@media screen and (max-width:1260px) {
+    body#pagetop #kv .copy h1 {
+        width: 300px;
+    }
+    
+    body#pagetop #kv .copy .sub {
+        font-size: 20px;
+    }
+    
+    .scrolldown span {
+        top: -40px;
+    }
+    
+    .scrolldown::before {
+        bottom: -50px;
+    }
+    
+    .scrolldown::after {
+        bottom: -50px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    body#pagetop #kv .copy h1 {
+        width: 260px;
+    }
+    
+    body#pagetop #kv .copy .sub {
+        font-size: 18px;
+    }
+    
+    .scrolldown span {
+        top: 10px;
+    }
+    
+    .scrolldown::before {
+        bottom: -100px;
+    }
+    
+    .scrolldown::after {
+        bottom: -100px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    body#pagetop #kv .img {
+        width: 90%;
+    }
+    
+    body#pagetop #kv .img::after {
+        content: "";
+        left: -7%;
+    }
+    
+    body#pagetop #kv .copy {
+        padding: 25px 10px 25px 30px;
+        top: auto;
+        bottom: -30%;
+    }
+    
+    body#pagetop #kv .copy h1 {
+        width: 230px;
+        margin-bottom: 20px;
+    }
+    
+     .scrolldown {
+        display: none;
+    }
+}
+
+@media screen and (max-width:580px) {
+    body#pagetop #kv .copy h1 {
+        font-size: 50px;
+        margin-bottom: 10px;
+    }
+    
+    body#pagetop #kv .copy .sub {
+        font-size: 14px;
+    }
+}
+
+/* message */
+body#pagetop #message {
+	padding-top: 220px;
+}
+body#pagetop #message h2 {
+	width: 90%;
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 5%;
+}
+body#pagetop #message > div {
+	width: 75%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: 0;
+}
+body#pagetop #message > div .catchcopy {
+	color: #5D7FDB;
+	font-size: 24px;
+	line-height: 1.5;
+    margin-bottom: 30px;
+    padding-left: 7%;
+    padding-right: 20%;
+}
+body#pagetop #message > div .txt {
+	font-size: 16px;
+    background-color: #FAEFF3;
+    padding-top: 40px;
+    padding-bottom: 50px;
+    padding-left: 7%;
+    padding-right: 20%;
+}
+body#pagetop #message > div .txt span.annotations {
+	display: block;
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+@media screen and (max-width:767px) {
+	body#pagetop #message {
+		padding-top: 180px;
+	}
+	body#pagetop #message > div .catchcopy {
+		font-size: 32px;
+		padding-left: 5%;
+		padding-right: 5%;
+	}
+	body#pagetop #message > div .txt {
+		padding-left: 5%;
+		padding-right: 5%;
+	}
+}
+
+@media screen and (max-width:580px) {
+	body#pagetop #message > div {
+		width: 87%;
+	}
+}
+
+@media screen and (max-width:414px) {
+	body#pagetop #message {
+		padding-top: 100px;
+	}
+}
+
+/* interview */
+body#pagetop #interview {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 170px;
+    padding-bottom: 130px;  
+    overflow: hidden;
+}
+
+body#pagetop #interview .txtArea,
+body#pagetop #interview .imgArea {
+    width: 50%;
+}
+
+body#pagetop #interview .txtArea {
+    display: flex;
+    justify-content: flex-end;
+    padding-right:8%;
+    padding-left: 3%;
+}
+
+body#pagetop #interview .txtArea .inner {
+    width: 100%;
+    max-width: 460px
+}
+
+body#pagetop #interview .txtArea .inner h3 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 300;
+}
+
+body#pagetop #interview .txtArea .inner .txt {
+    font-size: 16px;
+    line-height: 2.2;
+}
+
+body#pagetop #interview .imgArea {
+    position: relative;
+    margin-top: 30px;
+}
+
+body#pagetop #interview .imgArea::after {
+    content: "";
+    display: block;
+    width: 87%;
+    height: 130.4%;
+    background-color: #FFFDC8;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    z-index: -99;
+}
+
+
+body#pagetop #interview .imgArea ul {
+    width: 112%;
+    overflow: hidden;
+}
+
+body#pagetop #interview .imgArea ul li {
+    position: relative;
+    margin: 0 15px;
+}
+
+body#pagetop #interview .imgArea ul li a,
+body#pagetop #interview .imgArea ul li a:focus,
+body#pagetop #interview .imgArea ul li a:active {
+    color: #333;
+}
+
+body#pagetop #interview .imgArea ul li a:hover {
+    color: #5D7FDB;
+}
+
+body#pagetop #interview .imgArea ul li a:hover img {
+    transform:scale(1.1,1.1);
+    transition:1s all;
+}
+
+body#pagetop #interview .imgArea ul li .img {
+    width: 100%;
+    max-width: 520px;
+    overflow: hidden;
+}
+
+body#pagetop #interview .imgArea ul li .img img {
+    width: 100%;
+    transition:1s all;
+}
+
+body#pagetop #interview .imgArea ul li .txt {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 15px 20px;
+    display: inline-block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+body#pagetop #interview .imgArea ul li .txt .position {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+body#pagetop #interview .imgArea ul li .txt .name {
+    font-size: 18px;
+}
+
+body#pagetop #interview .linkBtn {
+    text-align: right;
+}
+
+body#pagetop #interview button.slick-prev {
+    display: none;
+}
+
+body#pagetop #interview .slick-slider {
+    position: static;
+}
+
+button.slick-next {
+    width: 30px;
+    height: 30px;
+
+    right: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    transform: none;
+    padding: 8px 9px;
+    border-radius: 90px;
+}
+
+body#pagetop #interview button.slick-next::before {
+    content: "＞";
+    color: #000000;
+    font-size: 16px;
+}
+
+.slick-prev:hover, .slick-prev:focus, .slick-next:hover, .slick-next:focus {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+@media screen and (max-width:1920px) {
+    body#pagetop #interview .txtArea .inner h3 {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    body#pagetop #interview {
+        display: block;
+    }
+    
+    body#pagetop #interview .txtArea,
+    body#pagetop #interview .imgArea {
+        width: 100%;
+    }
+    
+    body#pagetop #interview .imgArea {
+        padding-left: 10%;
+    }
+    
+    body#pagetop #interview .txtArea {
+        display: block;
+        margin-bottom: 21%;
+        padding: 0 6%;
+    }
+    
+    body#pagetop #interview .txtArea .inner {
+        max-width: 580px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    body#pagetop #interview {
+        padding-top: 100px;
+    }
+    
+    body#pagetop #interview .txtArea .inner h3 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    body#pagetop #interview .imgArea {
+        padding-left: 0;
+    }
+    
+    body#pagetop #interview .imgArea ul {
+        width: 100%;
+    }
+    
+    body#pagetop #interview .imgArea ul li .txt {
+        padding: 10px 15px;
+        position: inherit;
+        width: 100%;
+    }
+    
+    body#pagetop #interview .imgArea ul li .txt .position {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    
+    body#pagetop #interview .imgArea ul li .txt .name {
+        font-size: 18px;
+    }
+}
+
+/* environment */
+body#pagetop #environment {
+    background-color: #E9F2FF;
+    padding: 80px 0 90px;
+}
+
+body#pagetop #environment h2 {
+    text-align: center
+}
+
+body#pagetop #environment .box {
+    position: relative;
+}
+
+body#pagetop #environment .box:not(:last-of-type) {
+    margin-bottom: 80px;
+}
+
+body#pagetop #environment .box .imgArea img {
+    width: 80%;
+}
+
+body#pagetop #environment .box:nth-of-type(odd) .imgArea img {
+    display: block;
+    margin: 0 auto 0 0;
+}
+
+body#pagetop #environment .box:nth-of-type(even) .imgArea img {
+    display: block;
+    margin: 0 0 0 auto;
+}
+
+body#pagetop #environment .box .txtArea {
+    width: 32%;
+    background-color: #FFF;
+    padding: 40px 55px 30px 55px;
+    display: inline-block;
+    z-index: 0;
+}
+
+body#pagetop #environment .box:nth-of-type(odd) .txtArea {
+    margin: -250px 0 -2px 51%;
+}
+
+body#pagetop #environment .box:nth-of-type(even) .txtArea {
+    margin: -250px 0 -2px 8%;
+}
+
+body#pagetop #environment .box .txtArea h3 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 300;
+}
+
+body#pagetop #environment .box .txtArea h3 span {
+    color: #5D7FDB;
+    font-size: 18px;
+}
+
+body#pagetop #environment .box .txtArea .txt {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+body#pagetop #environment .linkBtn {
+    text-align: right;
+}
+
+@media screen and (max-width:1500px) {    
+    body#pagetop #environment .box .txtArea {
+        width: 36%;
+    }
+
+    body#pagetop #environment .box:nth-of-type(odd) .txtArea {
+        margin: -170px 0 -2px 56%;
+    }
+
+    body#pagetop #environment .box:nth-of-type(even) .txtArea {
+        margin: -170px 0 -2px 8%;
+    }
+}
+
+@media screen and (min-width:991px) and (max-width:1360px) {
+	body#pagetop #environment .box .txtArea h3 {
+		font-size: 25px;
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+@media screen and (max-width:991px) {
+     body#pagetop #environment .box {
+        width: 90%;
+    }
+    
+    body#pagetop #environment .box:nth-of-type(even) {
+        margin: 0 0 0 auto;
+    }
+    
+    body#pagetop #environment .box .imgArea img {
+        width: 100%;
+    }
+    
+    body#pagetop #environment .box .txtArea {
+        width: 100%;
+        position: initial;
+    }
+    
+     body#pagetop #environment .box:nth-of-type(odd) .txtArea {
+        margin: 0;
+        padding: 30px 35px 30px 35px;
+    }
+
+    body#pagetop #environment .box:nth-of-type(even) .txtArea {
+        margin: 0;
+        padding: 30px 35px 30px 35px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    body#pagetop #environment {
+        padding: 80px 0 50px;
+    }
+
+    body#pagetop #environment .box:not(:last-of-type) {
+        margin-bottom: 50px;
+    }
+    
+    body#pagetop #environment .box .txtArea h3 {
+        display: block;
+        font-size: 24px;
+        
+    }
+    
+    body#pagetop #environment .box .txtArea h3 span {
+        display: block;
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    body#pagetop #environment .box .txtArea h3 {
+        margin-bottom: 20px;
+    }
+}
+
+/* company */
+body#pagetop #company {
+    padding: 100px 0 40px 0;
+    overflow: hidden;
+}
+
+body#pagetop #company h2 {
+    text-align: center;
+}
+
+body#pagetop #company .content {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+}
+
+body#pagetop #company .box {
+    width: 50%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body#pagetop #company .box:nth-of-type(2) {
+    padding-left: 40px;
+    padding-right: 20px;
+}
+
+body#pagetop #company .box .message {
+    position: relative;
+}
+
+body#pagetop #company .box .message::before {
+    content: "";
+    width: 94%;
+    height: 94.4%;
+    background-color: #FFFDC8;
+    display: block;
+    position: absolute;
+    top: 50px;
+    left: 40px;
+    z-index: -1;
+}
+
+body#pagetop #company .box .message .img {
+    width: 100%;
+    max-width: 470px;
+    margin-bottom: 20px;
+}
+
+body#pagetop #company .box .message .img img {
+    width: 100%;
+}
+
+body#pagetop #company .box .message h3 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-left: 60px;
+}
+
+body#pagetop #company .box .message h3 span {
+    font-size: 18px;
+    font-family: 'Lato', sans-serif;
+    color: #5D7FDB;
+    display: block;
+    margin-top: 10px;
+}
+
+body#pagetop #company .box .message .linkBtn {
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+body#pagetop #company .box .training {
+    position: relative;
+    margin-bottom: 150px;
+}
+
+body#pagetop #company .box .training .img > div {
+    width: 220px;
+    display: inline-block;
+}
+
+body#pagetop #company .box .training .img > div img {
+    width: 100%;
+}
+
+body#pagetop #company .box .training::before {
+    content: "";
+    width: 94%;
+    height: 220px;
+    background-color: #FFFDC8;
+    display: block;
+    position: absolute;
+    top: 72px;
+    left: 40px;
+    z-index: -1;
+}
+
+body#pagetop #company .box .training .txt {
+    position: absolute;
+    top: 50px;
+    right: 0;
+}
+
+body#pagetop #company .box .challenge {
+    position: relative;
+}
+
+body#pagetop #company .box .challenge .img {
+    text-align: right;
+}
+
+body#pagetop #company .box .challenge .img > div {
+    width: 220px;
+    display: inline-block;
+}
+
+body#pagetop #company .box .challenge .img > div img {
+    width: 100%;
+}
+
+body#pagetop #company .box .challenge::before {
+    content: "";
+    width: 94%;
+    height: 220px;
+    background-color: #FFFDC8;
+    display: block;
+    position: absolute;
+    top: 90px;
+    right: 40px;
+    z-index: -1;
+}
+
+body#pagetop #company .box .challenge .txt {
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+
+body#pagetop #company .box .training h3,
+body#pagetop #company .box .challenge h3 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+body#pagetop #company .box .challenge h3 {
+    letter-spacing: -.1rem;
+}
+
+body#pagetop #company .box .training h3 span,
+body#pagetop #company .box .challenge h3 span {
+    font-size: 18px;
+    font-family: 'Lato', sans-serif;
+    color: #5D7FDB;
+    display: block;
+    margin-top: 10px;
+}
+
+body#pagetop #company .box .challenge h3 span {
+    letter-spacing: 0rem;
+}
+
+@media screen and (max-width:991px) {
+    body#pagetop #company .content {
+        display: block;
+    }
+    
+    body#pagetop #company .box {
+        width: 70%;
+        max-width: 470px;
+        margin: auto;
+        padding-left: 0;
+        padding-right: 0;
+        
+    }
+    
+    body#pagetop #company .box:nth-of-type(2) {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    body#pagetop #company .box .message {
+        margin-bottom: 80px;
+    }
+    
+    body#pagetop #company .box .message h3 {
+        font-size: 24px;
+        margin-left: 0;
+    }
+    
+    body#pagetop #company .box .message::before {
+        width: 100%;
+        left: auto;
+        right: 40px;
+    }
+    
+    body#pagetop #company .box .message .linkBtn {
+        margin-left: 0;
+    }
+    
+    body#pagetop #company .box .training {
+        margin-bottom: 100px;
+    }
+    
+    body#pagetop #company .box .training h3,
+    body#pagetop #company .box .challenge h3 {
+        font-size: 24px;
+    }
+    
+    body#pagetop #company .box .training .img {
+        text-align: center;
+        margin-right: 0;
+    }
+    
+    body#pagetop #company .box .training .txt {
+        position: initial;
+        margin-top: 20px;
+    }
+    
+    body#pagetop #company .box .training .img > div,
+    body#pagetop #company .box .challenge .img > div {
+        width: 100%;
+    }
+    
+    body#pagetop #company .box .training::before,
+    body#pagetop #company .box .challenge::before{
+        width: 100%;
+        height: 94%;
+    }
+    
+    body#pagetop #company .box .training::before {
+        left: auto;
+        right: 40px;
+    }
+    
+    body#pagetop #company .box .challenge .img {
+        text-align: center;
+    }
+    
+    body#pagetop #company .box .training img,
+    body#pagetop #company .box .challenge img {
+        width: 100%;
+    }
+    
+     body#pagetop #company .box .challenge .txt {
+/"        position: initial;
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width:500px) {
+    body#pagetop #company .box .message .img::before {
+        height: 153%;
+    }
+    
+    body#pagetop #company .box .training .img > div::before,
+    body#pagetop #company .box .challenge .img > div::before{
+        height: 150%;
+    }
+}
+
+/* recruit */
+body#pagetop #recruit {
+    padding: 100px 0 150px 0;
+}
+
+body#pagetop #recruit h2 {
+    text-align: center;
+}
+
+body#pagetop #recruit ul {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+body#pagetop #recruit ul li {
+    width: 240px;
+}
+
+body#pagetop #recruit ul li .mainTitle {
+    font-size: 32px;
+    padding: 20px;
+}
+
+body#pagetop #recruit ul li:first-of-type .mainTitle {
+    background-color: #BAEEFF;
+}
+
+body#pagetop #recruit ul li:nth-of-type(2) .mainTitle {
+    background-color: #FFE682;
+}
+
+body#pagetop #recruit ul li:nth-of-type(3) .mainTitle {
+    background-color: #DFE890;
+}
+
+body#pagetop #recruit ul li:nth-of-type(4) .mainTitle {
+    background-color: #fbb0c0;
+}
+
+body#pagetop #recruit ul li .mainTitle > div {
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    border: 1px solid #FFF;
+    display: table;
+}
+
+body#pagetop #recruit ul li:first-of-type .mainTitle > div {
+    background-color: #BAEEFF;
+}
+
+body#pagetop #recruit ul li:nth-of-type(2) .mainTitle > div {
+    background-color: #FFE682;
+}
+
+body#pagetop #recruit ul li:nth-of-type(3) .mainTitle > div {
+    background-color: #DFE890;
+}
+
+body#pagetop #recruit ul li .mainTitle span {
+    display: table-cell;
+    vertical-align: middle;
+}
+#kv{
+    top:80px;
+}
+@media screen and (min-width:800px) and (max-width:1512px) {
+	#kv{
+		top:110px;
+	}
+}
+@media screen and (min-width:769px) and (max-width:799px) {
+	#kv{
+		top:146px;
+	}
+}
+
+
+@media screen and (max-width:768px) {
+    body#pagetop #recruit ul {
+        display: block
+    }
+    
+    body#pagetop #recruit ul li {
+        margin: auto;
+    }
+    
+    body#pagetop #recruit ul li:not(:last-of-type) {
+        margin-bottom: 50px;
+    }
+    .sub_nav{
+        display: none;
+    }
+    #kv{
+        top:60px;
+    }
+}
+@media screen and (max-width:414px) {
+    #kv{
+        top:20px;
+    }
+}
+
+
+/* 以下は新規追加したトップのサブナビゲーション */
+.sub_nav{
+    padding: 24px 16px 16px;
+    position:fixed;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, 0%);
+    background-color: #fff;
+    z-index: 9999;
+    text-align: center;
+}
+.sub_nav ul{
+    font-size:14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.sub_nav ul li{
+    list-style: none;
+    display: inline;
+    padding: 0 6px;
+    font-family: 'BIZ UDPGothic', sans-serif;
+   margin-bottom: 10px; 
+   border-left:1px solid #003893;
+   padding:0px 16px;
+}
+
+.sub_nav ul li span{
+    color:#003893;
+}
+.sub_nav a{
+    text-decoration: none;
+}
+.sub_nav a:hover{
+    opacity: 0.4;
+}
+@media screen and (max-width:768px) {
+    .sub_nav{
+        display: none;  
+    }
+    body{
+        margin-top: 18px!important;
+    }
+}
+.header-btn-item a{
+    font-family: 'BIZ UDPGothic', sans-serif;
+}
+@media screen and (max-width:414px) {
+body#pagetop #interview{
+    padding-top: 64px;
+}
+}
+/* 新規追加したトップのサブナビゲーションここまで */

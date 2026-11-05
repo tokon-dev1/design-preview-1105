@@ -1,0 +1,491 @@
+@charset "utf-8";
+
+/* kv */
+#kv {
+    margin-bottom: 6%;
+    position: relative;
+}
+
+#kv .img {
+    width: 87%;
+    height: 32vw;
+    background-image: url(../images/kv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 0 0;
+    position: relative
+}
+
+#kv .img img {
+    width: 100%;
+}
+
+#kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 105%;
+    background-color: #FFFDC8;
+    position: absolute;
+    right: -8%;
+    top: 14%;
+    z-index: -9;
+}
+
+#kv .copy {
+    padding: 70px 110px 70px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 50%;
+    right: 6%;
+}
+
+#kv .copy h1 {
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #5D7FDB;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+#kv .copy h1 img {
+    width: 100%;
+}
+
+#kv .copy .sub {
+    font-size: 24px;
+}
+
+@media screen and (max-width:1920px) {
+    
+    #kv .copy .sub {
+        font-size: 22px;
+    }   
+}
+
+@media screen and (max-width:1500px) {
+    #kv .copy {
+        padding: 50px 60px 50px 40px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    
+    #kv .copy {
+        padding: 30px 60px 30px 30px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 36px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    
+    #kv .copy {
+        top: auto;
+        bottom: -70px;
+        transform: translateY(0);
+    }
+    
+    #kv .copy h1 {
+        font-size: 44px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #kv .copy h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 14px;
+    }
+}
+
+section h2 {
+    font-size: 43px;
+    font-weight: 400;
+    text-align: center;
+    color: #5D7FDB;
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
+
+h2 br.sp {
+    display: none;
+}
+
+@media screen and (max-width:1500px) {
+    h2 {
+        font-size: 36px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    h2 {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    h2 {
+        padding-top: 80px;
+        padding-bottom: 50px;
+    }
+    
+    h2 br.sp {
+        display: block;
+    }
+}
+
+/* profile */
+#profile {
+    margin-bottom: 150px;
+}
+
+#profile ul {
+    width: 100%;
+    max-width: 1070px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#profile ul li {
+    width: 400px;
+    position: relative;
+}
+
+#profile ul li::before {
+    content: "";
+    width: 130%;
+    height: 82%;
+    display: block;
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+#profile ul li:first-of-type::before {
+    background-color: #FAEFF3;
+}
+
+#profile ul li:nth-of-type(2)::before {
+    background-color: #E1F3F8;
+}
+
+#profile ul li .eyecatching {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+#profile ul li .eyecatching .img {
+	line-height: 0;
+}
+
+#profile ul li .eyecatching .img img {
+    width: 100%;
+}
+
+#profile ul li .eyecatching .name {
+    font-size: 16px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(255, 255, 255, .8);
+    padding: 15px 20px;
+}
+
+#profile ul li .eyecatching .name .initial span {
+	font-size: 18px;
+	margin-right: 1rem;
+}
+
+#profile ul li h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+#profile ul li p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+@media screen and (max-width:1500px) {
+    #profile ul {
+        width: 940px;
+    }
+    
+    #profile ul li {
+        width: 340px;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    #profile ul {
+        width: 820px;
+    }
+    
+    #profile ul li {
+        width: 320px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    #profile ul {
+        width: 100%;
+        max-width: 680px;
+    }
+    
+    #profile ul li {
+        width: 280px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    #profile ul {
+        display: block;
+    }
+    
+    #profile ul li {
+        margin: auto;
+    }
+    
+    #profile ul li::before {
+        width: 124%;
+        height: 80%;
+    }
+    
+    #profile ul li:not(:last-of-type) {
+        margin-bottom: 80px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #profile {
+        margin-bottom: 100px;
+    }
+}
+
+/* cross talk */
+article.contents section {
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+article.contents section:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+article.contents section .txt {
+    width: 55%;
+}
+
+article.contents section .txt .inner {
+    width: 100%;
+    max-width: 650px;
+}
+
+article.contents section:nth-of-type(odd) .txt .inner {
+    margin-left: auto;
+    margin-right: 0;
+    padding-right: 50px;
+}
+
+article.contents section:nth-of-type(even) .txt .inner {
+    margin-left: 0;
+    margin-right: auto;
+    padding-left: 50px;
+}
+
+article.contents section .txt .inner h3 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+article.contents section .txt .inner dl {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+article.contents section .txt .inner dt {
+    width: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+article.contents section .txt .inner dt.pink {
+    color: #F088AC;
+}
+
+article.contents section .txt .inner dt.blue {
+    color: #4ECCF2;
+}
+
+article.contents section .txt .inner dd {
+    width: calc(100% - 50px);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+article.contents section .img {
+    width: 45%;
+}
+
+article.contents section .img img {
+    width: 100%;
+}
+
+@media screen and (max-width:1500px) {
+    article.contents section .txt {
+        width: 60%;
+    }
+    
+    article.contents section .txt .inner {
+        max-width: 600px;
+    }
+    
+    article.contents section .txt .inner h3 {
+        font-size: 30px;
+    }
+
+    article.contents section .img {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    article.contents section .txt .inner {
+        max-width: 520px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    article.contents section {
+        display: block;
+    }
+    
+    article.contents section .txt {
+        width: 94%;
+        margin: auto;
+    }
+    
+    article.contents section .txt .inner {
+        max-width: 680px;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding: 0 !important;
+    }
+    
+    article.contents section .img {
+        width: 94%;
+        max-width: 580px;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width:580px) {
+    article.contents section {
+        margin-bottom: 80px;
+    }
+    
+    article.contents section .txt .inner h3 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+    
+    article.contents section .txt .inner dl {
+        margin-bottom: 30px;
+    }
+}
+
+#btn-effort {
+    max-width: 600px;
+    width: 100%;
+    margin: auto auto 80px;
+}
+
+#btn-effort .btn{
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    display: inline-block;
+    padding: 25px 0;
+    text-align: center;
+    outline: none;
+    transition: ease .2s;
+    width: 100%;
+    font-size: 28px;
+    line-height: 1;
+    background-color: #003893;
+    border-radius: 90px;
+}
+
+#btn-effort .btn span {
+    position: relative;
+    z-index: 3;
+    color:#FFFFFF;
+}
+
+#btn-effort .btn:hover span{
+  color:#FFFFFF;
+}
+
+#btn-effort .bgcenterx:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background: #F088AC;
+    width: 100%;
+    height: 100%;
+    transition: transform .3s cubic-bezier(0.8, 0, 0.2, 1) 0s;
+    transform: scale(0, 1);
+    transform-origin: top;
+}
+
+#btn-effort .bgcenterx:hover:before{
+    transform:scale(1, 1);
+}
+
+@media screen and (max-width:991px) {
+    #btn-effort .bgcenterx:before {
+        background: #003893;
+    }
+}
+
+@media screen and (max-width:767px) {
+     #btn-effort {
+        max-width: 440px;
+        width: 90%;
+    }
+    
+    #btn-effort .btn {
+        font-size: 24px;
+    }
+}

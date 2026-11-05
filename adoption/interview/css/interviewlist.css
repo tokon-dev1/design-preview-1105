@@ -1,0 +1,330 @@
+@charset "utf-8";
+
+/* kv */
+#kv {
+    margin-bottom: 6%;
+    position: relative;
+}
+
+#kv .img {
+    width: 87%;
+    height: 32vw;
+    background-image: url(../images/kv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 0 0;
+    position: relative
+}
+
+#kv .img img {
+    width: 100%;
+}
+
+#kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 105%;
+    background-color: #FFFDC8;
+    position: absolute;
+    right: -8%;
+    top: 14%;
+    z-index: -9;
+}
+
+#kv .copy {
+    padding: 70px 110px 70px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 50%;
+    right: 6%;
+}
+
+#kv .copy h1 {
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #5D7FDB;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+#kv .copy h1 img {
+    width: 100%;
+}
+
+#kv .copy .sub {
+    font-size: 24px;
+}
+
+@media screen and (max-width:1920px) {
+    
+    #kv .copy .sub {
+        font-size: 22px;
+    }   
+}
+
+@media screen and (max-width:1500px) {
+    #kv .copy {
+        padding: 50px 60px 50px 40px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width:1260px) {
+    
+    #kv .copy {
+        padding: 30px 60px 30px 30px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 36px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    
+    #kv .copy {
+        top: auto;
+        bottom: -70px;
+        transform: translateY(0);
+    }
+    
+    #kv .copy h1 {
+        font-size: 44px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #kv .copy h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 14px;
+    }
+}
+
+/* interview list */
+#interviewList {
+    padding-top: 100px;
+    position: relative;
+}
+
+#interviewList::before {
+    content: "";
+    width: 48%;
+    height: 920px;
+    display: block;
+    background-color: #E9F2FF;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    z-index: -2;
+}
+
+#interviewList::after {
+    content: "Staff Interview";
+    font-size: 100px;
+    font-weight: 700;
+    font-family: 'Lato', sans-serif;
+    color: #FFF;
+     -ms-writing-mode: tb-rl;
+    writing-mode: vertical-rl;
+    position: absolute;
+    top: 20%;
+    right: 6%;
+    z-index: -1;
+}
+
+#interviewList .inner {
+    width: 100%;
+    max-width: 1070px;
+    margin: auto;
+}
+
+#interviewList .inner .boxList {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#interviewList .inner .boxList .box {
+    width: calc((100% - 130px) / 3);
+    margin-bottom: 160px;
+    position: relative;
+}
+
+#interviewList .inner .boxList .box::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: absolute;
+    top: 50px;
+    left: -30px;
+    z-index: -1;
+}
+
+#interviewList .inner .boxList .box:nth-of-type(odd)::before {
+    background-color: #FAEFF3;
+}
+
+#interviewList .inner .boxList .box:nth-of-type(even)::before {
+    background-color: #FFFDC8;
+}
+
+#interviewList .inner .boxList .box:not(:nth-of-type(3n)) {
+    margin-right: 65px;
+}
+
+#interviewList .inner .boxList .box a {
+    color: #333;
+    text-decoration: none;
+}
+
+#interviewList .inner .boxList .box a:hover .eyecatching .img img {
+    transform:translate(-50%, -50%) scale(1.1, 1.1);
+}
+
+#interviewList .inner .boxList .box a .eyecatching {
+    position: relative;
+}
+
+#interviewList .inner .boxList .box a .eyecatching .img {
+    margin-bottom: 20px;
+    overflow: hidden;
+    position: relative;
+	padding-top: 93.52941%;
+	width: 100%;
+}
+
+#interviewList .inner .boxList .box a .eyecatching .img img {
+    position: absolute;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	width: 100%;
+	max-width: 100%;
+    transition: 1s all;
+}
+
+#interviewList .inner .boxList .box a .eyecatching .name {
+    font-size: 13px;
+    font-weight: 400;
+	line-height: 1.9;
+    padding: 15px 20px;
+    background-color: rgba(255, 255, 255, .8);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#interviewList .inner .boxList .box a .join {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+#interviewList .inner .boxList .box a h3 {
+    font-size: 20px;
+    font-weight: 500;
+    width: 80%;
+}
+
+@media screen and (max-width:1500px) {
+    #interviewList::before {
+        height: 760px;
+    }
+    
+    #interviewList::after {
+        font-size: 70px;
+        right: 4%;
+    }
+    
+    #interviewList .inner {
+       max-width: 900px;
+    }
+    
+    #interviewList .inner .boxList .box {
+        margin-bottom: 120px;
+    }
+    
+    #interviewList .inner .boxList .box a h3 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    #interviewList::before {
+        width: 66%;
+        height: 148vw;
+        top: 10%;
+    }
+    
+    #interviewList::after {
+        display: none;
+    }
+    
+    #interviewList .inner {
+        width: 70%;
+    }
+    
+    #interviewList .inner .boxList .box {
+        width: calc((100% - 65px) / 2);
+    }
+    
+    #interviewList .inner .boxList .box:not(:nth-of-type(3n)) {
+        margin-right: auto;
+    }
+    
+    #interviewList .inner .boxList .box:not(:nth-of-type(even)) {
+        margin-right: 65px;
+    }
+    
+    #interviewList .inner .boxList .box a:hover .eyecatching .img img {
+        transform:translate(-50%, -50%) scale(1, 1);
+    }
+}
+
+@media screen and (max-width:768px) {
+    #interviewList::before {
+        display: none;
+    }
+    
+    #interviewList .inner {
+        width: 94%;
+        padding-left: 4%;
+    }
+    
+    #interviewList .inner .boxList {
+        display: block;
+    }
+    
+    #interviewList .inner .boxList .box {
+        width: 80%;
+        max-width: 300px;
+        margin-bottom: 120px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    #interviewList .inner .boxList .box:not(:nth-of-type(even)) {
+        margin-right: auto;
+    }
+}

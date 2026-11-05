@@ -1,0 +1,162 @@
+@charset "utf-8";
+
+/* 【採用下層ページ】以下は新規追加したヘッダフッタによる影響から表示を調整するCSS */
+#kv{
+    top:73px;
+    margin-bottom: 10%;
+}
+@media screen and (min-width:800px) and (max-width:1512px) {
+	#kv{
+		top:110px;
+	}
+}
+@media screen and (min-width:769px) and (max-width:799px) {
+	#kv{
+		top:146px;
+	}
+}
+#interviewList{
+    padding-top: 180px;
+}
+
+section img{
+    width:auto;
+}
+.cross h2{
+    font-size: 43px;
+    text-align: center;
+    color: #5D7FDB;
+    padding-top: 170px;
+    padding-bottom: 80px;
+    line-height: 1.5;
+}
+.cross h2,
+#contents section.box dl dt h2,
+#kv .copy .txt h2,
+#contents section.box dl dt h2,
+#desiredFigure dl dt h3
+{
+    font-weight: 400;
+}
+#growth{
+    width: 100%;
+    max-width: 1070px;
+    margin: auto;
+}
+#growth,#philosophy,#honesty{
+    margin: auto;
+}
+
+.kv_newgraduate{
+    margin-bottom: 6%;
+}
+#desiredFigure dl dt h3 {
+
+}
+@media screen and (max-width:1500px) {
+    .cross h2{
+        font-size: 36px;
+        padding-top: 120px;
+}
+#kv{
+    /*top:73px;*/
+    margin-bottom: 14%;
+}
+}
+@media screen and (max-width:1350px) {
+/*    #kv{
+        top:109px;
+}*/
+#growth,#philosophy,#honesty{
+    width: 94%;
+}
+article#growth h3 {
+    font-size: 28px;
+}
+}
+@media screen and (max-width:768px) {
+    #kv{
+        top:48px;
+    }
+    #interviewList{
+    padding-top: 100px;
+    }
+    .cross h2{
+        font-size: 28px;
+        padding-top: 100px;
+}
+#desiredFigure{
+    padding: 31px 0 60px;
+}
+section#contents01 .inner h2{
+    margin-top: 48px;
+}    
+}
+@media screen and (max-width:414px) {
+    #kv{
+        top:27px;
+}
+.p_message{
+    margin-bottom: 45%!important;
+}
+section#contents01 .inner h2{
+    margin-top: 80px;
+}  
+article#growth h3 {
+    font-size: 24px;
+}
+}
+
+/* 以下は新規追加したトップのサブナビゲーション */
+.sub_nav{
+    padding: 24px 16px 16px;
+    position:fixed;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, 0%);
+    background-color: #fff;
+    z-index: 9999;
+    text-align: center;
+}
+.sub_nav ul{
+    font-size:14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.sub_nav ul li{
+    list-style: none;
+    display: inline;
+    padding: 0 6px;
+    font-family: 'BIZ UDPGothic', sans-serif;
+   margin-bottom: 10px; 
+   border-left:1px solid #003893;
+   padding:0px 16px;
+}
+
+.sub_nav ul li span{
+    color:#003893;
+}
+.sub_nav a{
+    text-decoration: none;
+}
+.sub_nav a:hover{
+    opacity: 0.4;
+}
+@media screen and (max-width:768px) {
+    .sub_nav{
+        display: none;  
+    }
+    body{
+        margin-top: 18px!important;
+    }
+}
+.header-btn-item a{
+    font-family: 'BIZ UDPGothic', sans-serif;
+}
+@media screen and (max-width:414px) {
+body#pagetop #interview{
+    padding-top: 64px;
+}
+}
+/* 新規追加したトップのサブナビゲーションここまで */

@@ -1,0 +1,141 @@
+@charset "UTF-8";
+/* ポテンシャル採用ページの増築（記事3本）用
+   色は今の採用サイトから取っている：黄 #FFBC20／淡い黄 #FFFFDA／桃 #FE9CBF・#F088AC／青 #4ECCF2・#E1F3F8／淡い青 #E9F2FF */
+
+/* ---- 原稿待ちの印（原稿が入ったら、この印ごと消える） ---- */
+.ph-text {
+  display: inline;
+  color: #8a6d1a;
+  background: #fff6d6;
+  outline: 1px dashed #e0b84a;
+  outline-offset: 2px;
+}
+.ph-tag {
+  font-size: 0.55em;
+  color: #8a6d1a;
+  margin-left: 0.5em;
+  vertical-align: middle;
+}
+
+/* ---- 記事の最後：育成制度・募集要項・エントリーへ ---- */
+.potential-back {
+  width: 90%;
+  max-width: 1070px;
+  margin: 40px auto 100px;
+}
+.potential-back ul {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+.potential-back li { flex: 1 1 260px; max-width: 340px; }
+.potential-back a {
+  display: block;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+  background: #fff;
+  border: 2px solid #4ECCF2;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.potential-back a:hover { background: #E1F3F8; }
+.potential-back a.primary { color: #fff; background: #FE9CBF; border-color: #FE9CBF; font-size: 18px; }
+.potential-back a.primary:hover { background: #F088AC; border-color: #F088AC; }
+
+/* ---- 座談会：参加者3人（今の型は2人用） ---- */
+body.crosstalk02 #profile ul { gap: 40px; }
+body.crosstalk02 #profile ul li { width: calc((100% - 80px) / 3); }
+body.crosstalk02 #profile ul li:nth-of-type(3)::before { background-color: #FFFFDA; }
+body.crosstalk02 article.contents section .txt .inner dt.green { color: #FFBC20; }
+@media screen and (max-width: 1500px) {
+  body.crosstalk02 #profile ul { width: 90%; max-width: 1070px; }
+}
+@media screen and (max-width: 991px) {
+  body.crosstalk02 #profile ul { width: 90%; }
+}
+@media screen and (max-width: 767px) {
+  body.crosstalk02 #profile ul li { width: 100%; max-width: 340px; }
+}
+
+/* ---- ポテンシャル採用ページ：冒頭の案内 ---- */
+#potential-guide {
+  width: 90%;
+  max-width: 860px;
+  margin: 0 auto 80px;
+  padding: 32px 40px;
+  text-align: center;
+  background: #E9F2FF;
+  border-radius: 10px;
+}
+#potential-guide .lead { font-size: 22px; font-weight: 500; margin-bottom: 12px; line-height: 1.6; }
+#potential-guide p { line-height: 2; margin-bottom: 20px; }
+#potential-guide .btn-guide {
+  display: inline-block;
+  padding: 14px 40px;
+  color: #fff;
+  background: #4ECCF2;
+  border-radius: 999px;
+  text-decoration: none;
+}
+#potential-guide .btn-guide::after { content: " ↓"; }
+@media screen and (max-width: 767px) {
+  #potential-guide { padding: 24px 20px; }
+  #potential-guide .lead { font-size: 18px; }
+}
+
+/* ---- ポテンシャル採用ページ：Story 欄に記事カード3枚（今の2枚とは別の段） ---- */
+#story > p.story-ai-lead { margin-top: 70px; margin-bottom: 40px; font-weight: 500; }
+#story > div.story-ai { gap: 30px; }
+#story > div.story-ai .box { width: calc((100% - 60px) / 3); }
+#story > div.story-ai .box:nth-of-type(1)::after { background-color: #E9F2FF; }
+#story > div.story-ai .box:nth-of-type(2)::after { background-color: #FFFFDA; }
+#story > div.story-ai .box:nth-of-type(3)::after { background-color: #FAEFF3; }
+#story > div.story-ai .box .txt-area { padding-left: 24px; padding-right: 24px; }
+#story > div.story-ai .box .txt-area h3 { font-size: 18px; line-height: 1.6; }
+@media screen and (max-width: 767px) {
+  #story > div.story-ai .box { width: 100%; max-width: 450px; }
+}
+
+/* ---- 特集への入口（採用トップ・先輩インタビュー一覧・新しい技術への挑戦） ---- */
+.potential-banner {
+  width: 90%;
+  max-width: 1070px;
+  margin: 60px auto 80px;
+}
+.potential-banner a {
+  display: grid;
+  gap: 8px;
+  padding: 36px 40px;
+  color: #fff;
+  background: #1B2B44;
+  border-left: 8px solid #FFD400;
+  text-decoration: none;
+  font-family: "BIZ UDPGothic", "Noto Sans JP", sans-serif;
+}
+.potential-banner__label { font-size: 14px; color: #FFD400; }
+.potential-banner__title { font-size: clamp(24px, 3.4vw, 36px); font-weight: 700; line-height: 1.3; }
+.potential-banner__text { font-size: 15px; line-height: 1.8; color: #D5DEEA; word-break: auto-phrase; }
+.potential-banner__more {
+  justify-self: start;
+  margin-top: 8px;
+  font-size: 15px;
+  border-bottom: 2px solid #FFD400;
+  padding-bottom: 2px;
+}
+.potential-banner a:hover .potential-banner__more { color: #FFD400; }
+.potential-banner a:focus-visible { outline: 3px solid #FFD400; outline-offset: 3px; }
+@media screen and (max-width: 767px) {
+  .potential-banner a { padding: 28px 24px; }
+}
+
+/* 見出し画像（本物の写真に差し替えるときは、ここを直す） */
+body.interview07 #kv .img { background-image: url("/design-preview-1105/adoption/potential-ph/interview07-kv.svg"); }
+body.interview08 #kv .img { background-image: url("/design-preview-1105/adoption/potential-ph/interview08-kv.svg"); }
+body.crosstalk02 #kv .img { background-image: url("/design-preview-1105/adoption/potential-ph/crosstalk02-kv.svg"); }

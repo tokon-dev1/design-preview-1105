@@ -1,0 +1,588 @@
+@charset "utf-8";
+
+/* kv */
+#kv {
+    margin-bottom: 6%;
+    position: relative;
+}
+
+#kv .img {
+    width: 87%;
+    height: 32vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto 0 0;
+    position: relative
+}
+
+body.interview01 #kv .img {
+    background-image: url("../images/01/kv.jpg");
+}
+body.interview02 #kv .img {
+    background-image: url("../images/02/kv.jpg");
+}
+body.interview03 #kv .img {
+    background-image: url("../images/03/kv.jpg");
+}
+body.interview04 #kv .img {
+    background-image: url("../images/04/kv.jpg");
+}
+body.interview05 #kv .img {
+    background-image: url("../images/05/kv.jpg");
+}
+body.interview06 #kv .img {
+    background-image: url("../images/06/kv.jpg");
+}
+
+#kv .img img {
+    width: 100%;
+}
+
+#kv .img::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 105%;
+    background-color: #FFFDC8;
+    position: absolute;
+    right: -8%;
+    top: 14%;
+    z-index: -9;
+}
+
+#kv .copy {
+    padding: 50px 110px 50px 60px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 50%;
+    right: 6%;
+    transform: translateY(-50%);
+}
+
+#kv .copy h1 {
+    font-size: 48px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #5D7FDB;
+    margin-bottom: 20px;
+    position: initial;
+}
+
+#kv .copy h1 img {
+    width: 100%;
+}
+
+#kv .copy .sub {
+    font-size: 18px;
+}
+
+#kv .copy .sub .position {
+    line-height: 2;
+}
+
+#kv .copy .sub .name span {
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+@media screen and (max-width:1260px) {
+    
+    #kv .copy {
+        padding: 50px 80px 50px 40px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    
+    #kv .copy {
+        padding: 30px 60px 30px 30px;
+    }
+    
+    #kv .copy h1 {
+        font-size: 40px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 16px;
+    }
+    
+    #kv .copy .sub .name span {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    #kv {
+       margin-bottom: 120px; 
+    }
+    
+    #kv .img {
+        height: 50vw;
+    }
+    
+    #kv .copy {
+        top: auto;
+        bottom: -100px;
+        transform: translateY(0);
+        padding: 20px 40px 20px 30px;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #kv .copy h1 {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    
+    #kv .copy .sub {
+        font-size: 14px;
+    }
+}
+
+
+/* interview */
+section#contents01 {
+    padding-top: 40px;
+    padding-bottom: 110px;
+}
+
+section#contents01 .inner {
+    width: 90%;
+    max-width: 1070px;
+    margin: auto;
+}
+
+section#contents01 .inner h2 {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 1.8;
+    margin-bottom: 85px;
+}
+
+section#contents01 .inner h2 br.sp {
+    display: none;
+}
+
+section#contents01 .inner h3 {
+    font-size: 32px;
+    font-weight: 500;
+    color: #5D7FDB;
+    margin-bottom: 40px;
+}
+
+section#contents01 .inner p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+section#contents02 {
+	margin-bottom: 170px;
+}
+
+section#contents02 .inner {
+	display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+	position: relative;
+}
+
+section#contents02 .inner::after {
+	content: "";
+	width: 94%;
+	height: 600px;
+	background-color: #F7EDF1;
+	position: absolute;
+	top: 16px;
+	right: 0;
+	z-index: -1;
+}
+
+section#contents02 .inner h3 {
+	color: #5D7FDB;
+	font-size: 32px;
+	font-weight: 400;
+	margin-bottom: 40px;
+	line-height: 1.8;
+}
+
+section#contents02 .inner .img {
+	width: 45%;
+}
+
+section#contents02 .inner .img img {
+	width: 100%;
+}
+
+section#contents02 .inner .txt {
+	width: 55%;
+}
+
+section#contents02 .inner .txt >div {
+	width: 90%;
+    max-width: 600px;
+    padding-top: 40px;
+    padding-left: 70px;
+	line-height: 2;
+}
+
+section#schedule .inner {
+    width: 90%;
+    max-width: 1080px;
+    margin: auto;
+}
+
+section#schedule .inner h3 {
+	font-size: 22px;
+    font-weight: 400;
+	line-height: 1.5;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+section#schedule .inner h3 span {
+	color: #5D7FDB;
+	font-size: 48px;
+	font-family: 'Lato', sans-serif;
+	display: block;
+}
+
+section#schedule .inner .schedule-list dl {
+	min-height: 76px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+section#schedule .inner .schedule-list dl:not(:last-of-type) {
+	margin-bottom: 16px;
+}
+
+section#schedule .inner .schedule-list dl:nth-of-type(odd):not(.lunch):not(.clockout),
+section#schedule .inner .schedule-list dl.lunch dt,
+section#schedule .inner .schedule-list dl.clockout dt {
+	background-color: #FEFCC7;
+	border-radius: 90px;
+}
+
+section#schedule .inner .schedule-list dl:nth-of-type(even):not(.lunch):not(.clockout) {
+	background-color: #E9F2FF;
+	border-radius: 90px;
+}
+
+section#schedule .inner .schedule-list dl dt,
+section#schedule .inner .schedule-list dl dd {
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+
+section#schedule .inner .schedule-list dl dt {
+	width: 180px;
+	color: #5D7FDB;
+	font-size: 22px;
+	font-weight: 700;
+	text-align: center;
+}
+
+section#schedule .inner .schedule-list dl dd {
+	width: calc(100% - 180px);
+	min-height: 76px;
+}
+
+section#schedule .inner .schedule-list dl:not(.lunch):not(.clockout) {
+	font-size: 16px;
+	line-height: 2;
+}
+
+section#schedule .inner .schedule-list dl.lunch dd,
+section#schedule .inner .schedule-list dl.clockout dd {
+	position: relative;
+}
+
+section#schedule .inner .schedule-list dl:not(.lunch):not(.clockout) dd {
+	padding-left: 30px;
+	padding-right: 30px;
+	box-sizing: border-box;
+}
+
+section#schedule .inner .schedule-list dl.lunch dd img,
+section#schedule .inner .schedule-list dl.clockout dd img {
+	width: 100%;
+	max-width: 840px;
+	position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+
+@media screen and (max-width:1500px) {
+}
+
+@media screen and (max-width:991px) {    
+    section#contents01 .inner h2 {
+        font-size: 36px;
+    }
+    
+    section#contents01 .inner h3 {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    section#contents01 {
+        padding-bottom: 80px;
+    }
+    
+    section#contents01 .inner h2 {
+        font-size: 30px;
+		line-height: 1.5;
+        margin-bottom: 40px;
+    }
+    
+    section#contents01 .inner h3 {
+        font-size: 28px;
+		line-height: 1.5;
+        margin-bottom: 25px;
+    }
+	
+	section#contents02 {
+		margin-bottom: 100px;
+	}
+	
+	section#contents02 .inner {
+		flex-direction: column;
+	}
+	
+	section#contents02 .inner::after {
+		height: 100%;
+	}
+	
+	section#contents02 .inner h3 {
+		font-size: 28px;
+		line-height: 1.5;
+		margin-bottom: 30px;
+	}
+	
+	section#contents02 .inner .img {
+		width: 90%;
+	}
+	
+	section#contents02 .inner .txt {
+		width: 94%;
+		margin-left: auto;
+		margin-right: 0;
+	}
+	
+	section#contents02 .inner .txt >div {
+		margin: auto;
+		padding-left: 0;
+		padding-bottom: 40px;
+		max-width: 700px;
+	}
+	
+	section#schedule .inner .schedule-list dl:not(.lunch):not(.clockout) {
+		display: block;
+		padding: 30px;
+	}
+	
+	section#schedule .inner .schedule-list dl:nth-of-type(odd):not(.lunch):not(.clockout),
+	section#schedule .inner .schedule-list dl:nth-of-type(even):not(.lunch):not(.clockout) {
+		border-radius: 30px;
+	}
+	
+	section#schedule .inner .schedule-list dl.lunch,
+	section#schedule .inner .schedule-list dl.clockout {
+		gap: 10px;
+	}
+	
+	section#schedule .inner .schedule-list dl.lunch dt,
+	section#schedule .inner .schedule-list dl.clockout dt {
+		font-size: 18px;
+		text-align: center;
+		padding: 20px 10px;
+		border-radius: 20px;
+		width: 120px;
+	}
+	
+	section#schedule .inner .schedule-list dl:not(.lunch):not(.clockout) dt {
+		width: 100%;
+		text-align: left;
+		margin-bottom: 10px;
+	}
+	
+	section#schedule .inner .schedule-list dl dt,
+	section#schedule .inner .schedule-list dl dd {
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+	
+	section#schedule .inner .schedule-list dl dd {
+		width: 100%;
+		padding: 0;
+	}
+	
+	section#schedule .inner .schedule-list dl.lunch dd,
+	section#schedule .inner .schedule-list dl.clockout dd {
+		width: calc(100% - 120px);
+		overflow: hidden;
+	}
+	
+	section#schedule .inner .schedule-list dl:not(.lunch):not(.clockout) dd {
+		padding-left: 0;
+		padding-right: 0;
+	}
+	
+	section#schedule .inner .schedule-list dl.lunch dd img,
+	section#schedule .inner .schedule-list dl.clockout dd img {
+		width: 140%;
+		left: 50%;
+	    transform: translate(-50%, -50%);
+	}
+}
+
+@media screen and (max-width:580px) {
+    section#contents01 .inner h2 br.sp {
+        display: block;
+    }
+	
+	section#schedule .inner h3 {
+		font-size: 18px;
+	}
+	
+	section#schedule .inner h3 span {
+		font-size: 40px;
+	}
+	
+	section#schedule .inner .schedule-list dl.lunch dd img,
+	section#schedule .inner .schedule-list dl.clockout dd img {
+		width: 220%;
+	}
+}
+
+/* footer slider */
+#footerSlider {
+    padding: 130px 0 100px;
+    overflow: hidden;
+}
+
+#footerSlider h2 {
+    font-size: 48px;
+    font-weight: 400;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    color: #5D7FDB;
+    margin-bottom: 40px;
+}
+
+#footerSlider .boxList {
+    width: 112%;
+    margin-left: -5%;
+}
+
+#footerSlider .boxList .box {
+    margin: 0 25px 50px;
+    position: relative;
+}
+
+#footerSlider .boxList .box::before {
+    content: "";
+    width: 100%;
+    height: 480px;
+    display: block;
+    position: absolute;
+    top: 50px;
+    left: -30px;
+    z-index: -1;
+}
+
+#footerSlider .boxList .box:nth-of-type(odd)::before {
+    background-color: #FAEFF3;
+}
+
+#footerSlider .boxList .box:nth-of-type(even)::before {
+    background-color: #FFFDC8;
+}
+
+#footerSlider .boxList .box a {
+    color: #333;
+    text-decoration: none;
+}
+
+#footerSlider .boxList .box a:hover .eyecatching .img img {
+    transform:translate(-50%, -50%) scale(1.1, 1.1);
+}
+
+#footerSlider .boxList .box a .eyecatching {
+    position: relative;
+}
+
+#footerSlider .boxList .box a .eyecatching .img {
+    margin-bottom: 20px;
+    overflow: hidden;
+    position: relative;
+	padding-top: 93.52941%;
+	width: 100%;
+}
+
+#footerSlider .boxList .box a .eyecatching .img img {
+    position: absolute;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	width: 100%;
+	max-width: 100%;
+    transition: 1s all;
+}
+
+#footerSlider .boxList .box a .eyecatching .name {
+    font-size: 13px;
+    font-weight: 400;
+	line-height: 1.9;
+    padding: 15px 20px;
+    background-color: rgba(255, 255, 255, .8);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#footerSlider .boxList .box a .join {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+#footerSlider .boxList .box a h3 {
+    font-size: 20px;
+    font-weight: 500;
+    width: 80%;
+}
+
+@media screen and (max-width:1500px) {
+    #footerSlider .boxList .box a h3 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:768px) {
+    #footerSlider {
+        padding: 100px 0 80px;
+    }
+    
+    #footerSlider .boxList {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width:580px) {
+    #footerSlider h2 {
+        font-size: 40px;
+    }
+}
