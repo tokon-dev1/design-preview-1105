@@ -97,8 +97,154 @@
 	
 	<section id="training-system">
 		<h2><span>Training System</span>教育研修体系</h2>
-		<p>クエストは入社年次や昇格時の階層別研修のほか、セカンドキャリア研修や経営幹部研修、各種専門教育などの教育プログラムを構築し、会社や上長が社員一人一人の成長をサポートします</p>
-		<div class="img"><img src="./images/training-system.png" alt=""></div>
+		<p>クエストは入社年次や昇格時の階層別研修のほか、セカンドキャリア研修や経営幹部研修などの教育プログラムを構築し、会社や上長が社員一人一人の成長をサポートします</p>
+				<!-- 教育研修体系の図（2026-12 に画像から HTML に置き換え）
+		     研修名を直すときは、下の <li> の中の文字を書き換えてください。
+		     <span class="ts-target"> は、スマートフォンで帯の下に出る対象の層です。研修の範囲を変えたときは、ここも合わせて直してください。
+		     帯の横の範囲は style="--from: 開始; --to: 終了;" で決まります（パソコンの帯の位置と、スマートフォンの色の帯の両方に使われます）。
+		     各層の境目の番号：メンバー層（～2年目）1〜10／メンバー層（3年目～）10〜19／リーダー層 19〜28／課長層・部長層エキスパート職 28〜41／事業部長 41〜49
+		     縦の段は style="grid-row: 段" です（1 が上）。 -->
+		<style>
+		#training-system .ts { --label: 10%; color: #333; font-family: "Noto Sans JP", sans-serif; line-height: 1.4; }
+		#training-system .ts ol, #training-system .ts ul { list-style: none; margin: 0; padding: 0; }
+		#training-system .ts ol.ts-levels, #training-system .ts ul.ts-bars { display: grid; grid-template-columns: repeat(48, minmax(0, 1fr)); }
+		#training-system .ts ol.ts-levels { margin-left: var(--label); margin-bottom: 6px; }
+		#training-system .ts-levels li {
+			display: flex; align-items: center; justify-content: center; text-align: center;
+			height: 70px; font-size: 15px; font-weight: 500; padding: 0 22px 0 30px;
+			clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%, 24px 50%);
+			margin-left: -20px;
+		}
+		#training-system .ts-levels li:first-child { clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 50%, calc(100% - 24px) 100%, 0 100%); margin-left: 0; padding-left: 8px; }
+		#training-system .ts-levels li { flex-wrap: wrap; align-content: center; }
+		#training-system .ts-levels li span { display: inline-block; white-space: nowrap; }
+		#training-system .ts-levels li:nth-child(1) { grid-column: 1 / 10; background: #F7EDF1; }
+		#training-system .ts-levels li:nth-child(2) { grid-column: 10 / 19; background: #F6C1C2; }
+		#training-system .ts-levels li:nth-child(3) { grid-column: 19 / 28; background: #FFBA70; }
+		#training-system .ts-levels li:nth-child(4) { grid-column: 28 / 41; background: #F7F08F; }
+		#training-system .ts-levels li:nth-child(5) { grid-column: 41 / 49; background: #B0EE99; }
+		#training-system .ts-row { display: flex; gap: 6px; margin-bottom: 5px; }
+		#training-system .ts-row h3 {
+			flex: 0 0 calc(var(--label) - 6px); margin: 0; display: flex; align-items: center; justify-content: center;
+			background: #FFFDC8; font-size: 15px; font-weight: 500; text-align: center; padding: 8px 4px;
+		}
+		#training-system .ts ul.ts-bars {
+			flex: 1; grid-auto-rows: minmax(38px, auto); row-gap: 8px; padding: 16px 0;
+			background: #F6F6F3 linear-gradient(to right, transparent calc(18.75% - 1px), #fff calc(18.75% - 1px) 18.75%, transparent 18.75% calc(37.5% - 1px), #fff calc(37.5% - 1px) 37.5%, transparent 37.5% calc(56.25% - 1px), #fff calc(56.25% - 1px) 56.25%, transparent 56.25% calc(83.333% - 1px), #fff calc(83.333% - 1px) 83.333%, transparent 83.333%);
+		}
+		#training-system .ts-bars li {
+			grid-column: var(--from) / var(--to);
+			display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+			margin: 0 8px; padding: 7px 6px; background: #5D7FDB; color: #fff; font-size: 14px; font-weight: 500;
+		}
+		#training-system .ts-bars li small { font-size: 12px; font-weight: 400; }
+		#training-system .ts-target { display: none; }
+		/* 幅が中くらいの画面：文字を少し小さくして、研修名を1行に収める */
+		@media screen and (min-width: 1100px) and (max-width: 1239px) {
+			#training-system .ts-levels li { font-size: 13px; padding: 0 20px 0 26px; }
+			#training-system .ts-row h3 { font-size: 14px; }
+			#training-system .ts-bars li { font-size: 12px; margin: 0 5px; padding: 7px 4px; }
+			#training-system .ts-bars li small { font-size: 11px; }
+		}
+		/* スマートフォン・タブレット：上に層の矢印、研修はカードにして、かかる層を色の帯で示す */
+		@media screen and (max-width: 1099px) {
+			/* 層の矢印は、スクロールしてもサイトのヘッダーの真下に残す（--ts-top は下のスクリプトがヘッダーの下端を測って入れる） */
+			#training-system .ts ol.ts-levels { display: flex; margin: 0 0 8px; padding: 6px 0; position: sticky; top: var(--ts-top, 45px); z-index: 5; background: #fff; }
+			#training-system .ts-levels li {
+				height: 56px; font-size: 10px; line-height: 1.3; padding: 0 10px 0 14px; margin-left: -8px;
+				clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%, 10px 50%);
+			}
+			#training-system .ts-levels li:first-child { clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%); padding-left: 4px; }
+			#training-system .ts-levels li:nth-child(1), #training-system .ts-levels li:nth-child(2), #training-system .ts-levels li:nth-child(3) { flex: 9 1 0; }
+			#training-system .ts-levels li:nth-child(4) { flex: 13 1 0; }
+			#training-system .ts-levels li:nth-child(5) { flex: 8 1 0; }
+			#training-system .ts-row { display: block; margin-bottom: 14px; }
+			@media screen and (max-width: 399px) { #training-system .ts-levels li { font-size: 9px; padding: 0 5px 0 10px; } }
+			@media screen and (max-width: 339px) { #training-system .ts-levels li { font-size: 8px; } }
+			#training-system .ts-row h3 { display: block; padding: 9px 14px; text-align: left; font-size: 16px; }
+			#training-system .ts ul.ts-bars { display: block; padding: 10px; background: #F6F6F3; }
+			#training-system .ts-bars li {
+				margin: 0 0 8px; padding: 12px 14px 10px; align-items: stretch; text-align: left;
+				background: #fff; color: #333; border-left: 4px solid #5D7FDB; font-size: 15px;
+			}
+			#training-system .ts-bars li:last-child { margin-bottom: 0; }
+			#training-system .ts-bars li small { font-size: 13px; color: #555; }
+			/* かかる層の帯：5色を並べ、範囲の外を灰色で覆う */
+			#training-system .ts-bars li::after {
+				content: ""; order: 2; display: block; height: 8px; margin-top: 10px; border-radius: 4px;
+				background:
+					linear-gradient(to right, #E4E4E4 calc((var(--from) - 1) / 48 * 100%), transparent calc((var(--from) - 1) / 48 * 100%) calc((var(--to) - 1) / 48 * 100%), #E4E4E4 calc((var(--to) - 1) / 48 * 100%)),
+					linear-gradient(to right, #F2D9E2 0 18.75%, #F6C1C2 18.75% 37.5%, #FFBA70 37.5% 56.25%, #F2EA6A 56.25% 83.333%, #B0EE99 83.333%);
+			}
+			#training-system .ts-target { display: block; order: 3; margin-top: 6px; font-size: 12px; font-weight: 400; color: #555; }
+		}
+		</style>
+		<div class="ts">
+			<ol class="ts-levels">
+				<li><span>メンバー層</span><span>（～2年目）</span></li>
+				<li><span>メンバー層</span><span>（3年目～）</span></li>
+				<li><span>リーダー層</span></li>
+				<li><span>課長層・</span><span>部長層</span><span>エキスパート職</span></li>
+				<li><span>事業部長</span></li>
+			</ol>
+
+			<div class="ts-row">
+				<h3>節目研修</h3>
+				<ul class="ts-bars">
+					<li style="--from: 1; --to: 10; grid-row: 1;">新人研修<span class="ts-target">対象：メンバー層（～2年目）</span></li>
+					<li style="--from: 1; --to: 10; grid-row: 2;">フォローアップ研修<span class="ts-target">対象：メンバー層（～2年目）</span></li>
+					<li style="--from: 5; --to: 15; grid-row: 3;">3年目フォローアップ研修<span class="ts-target">対象：メンバー層（～2年目）／メンバー層（3年目～）</span></li>
+					<li style="--from: 10; --to: 19; grid-row: 1 / 3; align-self: center;">新任J2研修<span class="ts-target">対象：メンバー層（3年目～）</span></li>
+					<li style="--from: 19; --to: 28; grid-row: 1;">新任J3研修<span class="ts-target">対象：リーダー層</span></li>
+					<li style="--from: 19; --to: 28; grid-row: 2;">中堅リーダー研修<small>（随時開催）</small><span class="ts-target">対象：リーダー層</span></li>
+					<li style="--from: 28; --to: 36; grid-row: 1;">新任M1/S1研修<span class="ts-target">対象：課長層・部長層エキスパート職</span></li>
+					<li style="--from: 29; --to: 37; grid-row: 2;">新任M2/S2研修<span class="ts-target">対象：課長層・部長層エキスパート職</span></li>
+					<li style="--from: 30; --to: 40; grid-row: 3;">M/S職フォローアップ研修<span class="ts-target">対象：課長層・部長層エキスパート職</span></li>
+				</ul>
+			</div>
+
+			<div class="ts-row">
+				<h3>共通研修</h3>
+				<ul class="ts-bars">
+					<li style="--from: 5; --to: 15; grid-row: 1;">OJTリーダー研修<span class="ts-target">対象：メンバー層（～2年目）／メンバー層（3年目～）</span></li>
+					<li style="--from: 32; --to: 47; grid-row: 1;">セカンドキャリア研修<small>（随時開催）</small><span class="ts-target">対象：課長層・部長層エキスパート職／事業部長</span></li>
+				</ul>
+			</div>
+
+			<div class="ts-row">
+				<h3>経営幹部育成</h3>
+				<ul class="ts-bars">
+					<li style="--from: 33; --to: 41; grid-row: 1;">経営幹部候補者研修<span class="ts-target">対象：課長層・部長層エキスパート職</span></li>
+					<li style="--from: 41; --to: 49; grid-row: 1;">経営幹部研修<span class="ts-target">対象：事業部長</span></li>
+				</ul>
+			</div>
+
+			<div class="ts-row">
+				<h3>自己啓発</h3>
+				<ul class="ts-bars">
+					<li style="--from: 1; --to: 49; grid-row: 1;">e-ラーニング<small>ビジネスコミュニケーション/セキュリティ/バックエンド/クラウド　etc.</small><span class="ts-target">対象：全階層</span></li>
+				</ul>
+			</div>
+		</div>
+		<script>
+		// 層の矢印を止める位置：サイトの固定ヘッダー（とサブメニュー）の下端
+		(function () {
+			var root = document.querySelector('#training-system .ts');
+			if (!root) return;
+			function update() {
+				var bottom = 0;
+				['.l-header', '.sub_nav'].forEach(function (sel) {
+					var el = document.querySelector(sel);
+					if (el && getComputedStyle(el).position === 'fixed') bottom = Math.max(bottom, el.getBoundingClientRect().bottom);
+				});
+				root.style.setProperty('--ts-top', Math.max(0, Math.round(bottom)) + 'px');
+			}
+			update();
+			window.addEventListener('resize', update);
+			window.addEventListener('scroll', update, { passive: true });
+		})();
+		</script>
+
 	</section>
     
     <article id="contents">
